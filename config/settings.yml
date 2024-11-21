@@ -1,0 +1,69 @@
+settings:
+  application:
+    version: 1.0.0
+    domain: localhost:8084
+    host: 0.0.0.0
+    ishttps: false
+    mode: debug
+    name: chongyi
+    port: 8085
+  database:
+    dbtype: mysql
+    host: 127.0.0.1
+    username: root
+    password: root
+    port: 3306
+  mysql:
+    # dbtype: mysql
+    # host: 192.168.0.218
+    # name: edisc_api
+    # password: mysql12345
+    # port: 3306
+    username: Yl_root
+    host: 192.168.0.217
+    name: edisc_api
+    # username: Yl_root
+    password: Root664@Yl
+    port: 3306
+    max_open_conns: 20
+    max_idle_conns: 5
+  oracle:
+    host: 192.168.0.231
+    name: XE
+    schema:
+    username: DL
+    password: dl123456
+    port: 1521
+  sqlserver:
+    host: 192.168.0.231
+    name: chongyi
+    username: zhangkun
+    password: ""
+    port: 1433
+  jwt:
+    secret: tracker
+    timeout: 172800
+  log:
+    dir: temp/logs
+    operdb: false
+    level: "Info"
+    filename: "runtime/runtime.log"
+    max_size: 200
+    max_age: 30
+    max_backups: 7
+  ssl:
+    key: keystring
+    pem: temp/pem.pem
+  job:
+    sync_project: "1 1 12 * *"
+  websocket:
+    port: 8097
+  # job使用
+  sync_project_url: http://127.0.0.1:8085/sycnProject
+
+  # chongyi
+  lis_url: "http://192.168.0.217:16081/api/hl7Mock"
+  #chongyiApiBaseUri: "http://172.25.103.100:9000"
+  chongyiApiBaseUri: "http://tool.cn"
+  chongyiSm4key: "103F67BDC98448AA"
+  TrackerBaseUri: ""

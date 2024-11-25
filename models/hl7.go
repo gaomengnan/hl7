@@ -26,8 +26,8 @@ type MSH struct {
 // 定义PID 段落消息
 // PID|||987651234||zhang^san||1990-07-31|M
 type PID struct {
-	PatientID         HL7StringType `hl7:"3"`
-	PatientIdentifier HL7StringType `hl7:"4"`
+	PatientID         HL7StringType `hl7:"2"`
+	PatientIdentifier HL7StringType `hl7:"3"`
 	PatientName       HL7StringType `hl7:"5"`
 	DateOfBirth       HL7StringType `hl7:"7"`
 	Sex               HL7StringType `hl7:"8"`

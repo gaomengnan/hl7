@@ -28,44 +28,41 @@ const (
 
 type Decoder struct {
 	r io.Reader
+	bytes []byte
 }
 
-func NewDecoder(reader io.Reader) *Decoder {
-	return &Decoder{r: reader}
+func NewDecoder(reader []byte) *Decoder {
+	return &Decoder{bytes: reader}
 }
-
-// read
 
 func (d *Decoder) ReadHl7Buf() ([]byte, error) {
-	r := bufio.NewReader(d.r)
-	var superBuf []byte
-	var err error
+	buffer := make([]byte, 1024) // 用于存储从 TCP 读取的数据
+	var messageBuffer bytes.Buffer
+	reader := bufio.NewReader(d.r)
 	for {
-		buf := make([]byte, 0, bufCap)
-		n, err := r.Read(buf[:cap(buf)])
-		buf = buf[:n]
-		quit := false
-		switch {
-		case err == io.EOF:
-			// log.Printf("->err == io.EOF")
-			superBuf = append(superBuf, buf...)
-			quit = true
-		case n < bufCap:
-			// log.Printf("->n < bufCap")
-			superBuf = append(superBuf, buf...)
-			// quit = true
-		case err != nil:
-			// log.Printf("->err != nil")
-			superBuf = nil
-		default:
-			// log.Printf("->default")
-			superBuf = append(superBuf, buf...)
-		}
-		if quit {
+		n, err := reader.Read(buffer)
+		if err != nil {
 			break
 		}
+		data := buffer[:n]
+		// 处理读取到的数据
+		for _, b := range data {
+			// 将字节添加到消息缓冲区
+			messageBuffer.WriteByte(b)
+			if b == 0x0B {
+				messageBuffer.Reset() // 清空缓冲区，准备接收新消息
+			}
+			if len(messageBuffer.Bytes()) >= 2 {
+				isEnd := bytes.HasSuffix(messageBuffer.Bytes(), []byte{0x1C, 0x0D})
+				if isEnd {
+					// 检测到 <FS><CR>，结束标志
+					return messageBuffer.Bytes(), nil
+				}
+			}
+		}
 	}
-	return superBuf, err
+	// 返回完整的 HL7 消息
+	return nil, nil
 }
 
 // Split will split a set of HL7 messages
@@ -104,12 +101,15 @@ func parse(val []rune) (segments []string, err error) {
 				// seg := Segment{Value: v}
 				// seg.parse(&m.Delimeters)
 				// m.Segments = append(m.Segments, seg)
-				segments = append(segments, string(v))
+
+				seg := strings.TrimPrefix(string(v), "\n")
+				segments = append(segments, seg)
 			}
 			return segments, nil
 		case ch == segTerm:
 			seg := val[i : ii-1]
-			segments = append(segments, string(seg))
+			segTrim := strings.TrimPrefix(string(seg), "\n")
+			segments = append(segments, segTrim)
 			// seg.parse(&m.Delimeters)
 			// m.Segments = append(m.Segments, seg)
 			i = ii
@@ -144,11 +144,13 @@ func saveFile(content string) {
 	defer file.Close()
 }
 
+
 func (d *Decoder) Decode() (out []*models.HL7Message, err error) {
-	buf, err := d.ReadHl7Buf()
-	if err != nil {
-		return nil, err
-	}
+	// buf, err := d.ReadHl7Buf()
+	// if err != nil {
+	// 	return nil, err
+	// }
+	buf := d.bytes
 	fmt.Println("Receive RawData.")
 	fmt.Println(string(buf))
 	saveFile(string(buf))

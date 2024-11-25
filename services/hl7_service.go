@@ -23,17 +23,20 @@ func NewHL7Service() *HL7Service {
 
 func (HL7Service) Locality(messages []*models.HL7Message) error {
 	db := database.Mysql.GetDB()
+	// ora := database.Oracle.GetDB()
+
 	return db.Transaction(func(tx *gorm.DB) error {
 		master := base_model.NewHospitalReporMmasterModel(tx)
 		detail := base_model.NewHospitalReporDetailModel(tx)
 		logModelObj := base_model.NewHospitalReporOriginDataModel(tx)
+		patientModel := models.PatientModel{}
 
 		for _, item := range messages {
 			// 报告单号使用消息ID
 			controlId := item.MSH.ControlID
 			obDateTime := item.OBR.ObservationDateTime
-			fmt.Println(obDateTime.String())
-			reportNo := "JHY" + controlId.String()
+
+			reportNo := "KMCMS" + controlId.String()
 			reportMatched, _ := master.ReportInfo(base_model.ReportMasterWhere{
 				ReportNo: reportNo,
 			})
@@ -50,7 +53,7 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 
 			parsedTime, err := time.ParseInLocation("20060102150405", obDateTime.String(), time.Local)
 			if err != nil {
-				return errors.New("观察日期解析错误")
+				return errors.New("ReportDateTime Error")
 			}
 			reportTime := parsedTime.Format("2006-01-02 15:04:05")
 			reportDate := parsedTime.Format("2006-01-02")
@@ -60,16 +63,33 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 			// 	reportDate = report.REPORTDATETIME.Time.Format("2006-01-02")
 			// }
 			name := item.PID.PatientName
-			fmt.Println(name)
-			fmt.Println(name.GetSubFields())
+			// fmt.Println(name)
+			// fmt.Println(name.GetSubFields())
+			patientId := item.PID.PatientIdentifier.String()
+
+			if patientId == "" {
+				return errors.New("PatientID Error")
+			}
+			patientRecords, _, err := patientModel.GetPatient(models.PatientQuery{
+				HisPatientNo: patientId,
+			})
+			if err != nil {
+				return err
+			}
+
+			if len(patientRecords) == 0 {
+				return fmt.Errorf("PatientId [%s] Not Found In Database", patientId)
+			}
+
+			patientIdNo := patientRecords[0].PATIENTIDENTIFYNO.String
 
 			masterReport := base_model.HospitalReporMmasterBaseModel{
 				IsSyncTracker:       1,
 				ReportSource:        base_model.ReportSourceoutHospital,
 				PatientName:         strings.Join(name.GetSubFields(), ""),
-				PatientIdentifyNo:   item.PID.PatientIdentifier.String(),
-				PatientId:           item.PID.PatientID.String(),
-				ReportType:          "jhy",
+				PatientIdentifyNo:   patientIdNo,
+				PatientId:           patientId,
+				ReportType:          "kmcms",
 				ReportName:          "监护仪",
 				ReportNo:            reportNo,
 				ReportTime:          base_model.ToSQLNullTime(reportTime),

@@ -1,0 +1,654 @@
+Label	Description	Multiple	Unit Description	Invalid value	Numeric Code (OBX-3.1)	Text code (OBX-3.2)	Code System (OBX-3.3)	OBX-4	OBX-6.2(UNIT)
+HR	Heart Rate	x1	bpm	-100	147842	MDC_ECG_HEART_RATE	MDC	1.7.4.147842	MDC_DIM_BEAT_PER_MIN
+PVC	PVC sum per minute	x1	bpm	-100	148066	MDC_ECG_V_P_C_RATE	MDC	1.7.2.148066	MDC_DIM_BEAT_PER_MIN
+HEART	Heart Pause sum per minute	x1	bpm	-100	2390	COMEN_ECG_HEARTS_PAUSE	99COMEN	1.7.2.2390	MDC_DIM_BEAT_PER_MIN
+ST-I	ST parameter - value ST1	x100	mv	-10000	131841	MDC_ECG_AMPL_ST_I	MDC	1.7.3.131841	MDC_DIM_MILLI_VOLT
+ST-II	ST parameter - value ST2	x100	mv	-10000	131842	MDC_ECG_AMPL_ST_II	MDC	1.7.3.131842	MDC_DIM_MILLI_VOLT
+ST-III	ST parameter - value ST3	x100	mv	-10000	131901	MDC_ECG_AMPL_ST_III	MDC	1.7.3.131901	MDC_DIM_MILLI_VOLT
+ST-AVR	ST parameter - value ST avR	x100	mv	-10000	131902	MDC_ECG_AMPL_ST_AVR	MDC	1.7.3.131902	MDC_DIM_MILLI_VOLT
+ST-AVL	ST parameter - value ST avL	x100	mv	-10000	131903	MDC_ECG_AMPL_ST_AVL	MDC	1.7.3.131903	MDC_DIM_MILLI_VOLT
+ST-AVF	ST parameter - value ST avF	x100	mv	-10000	131904	MDC_ECG_AMPL_ST_AVF	MDC	1.7.3.131904	MDC_DIM_MILLI_VOLT
+ST-V	ST parameter - value ST V	x100	mv	-10000	131927	MDC_ECG_AMPL_ST_V	MDC	1.7.3.131927	MDC_DIM_MILLI_VOLT
+ST-V1	ST parameter - value ST V1	x100	mv	-10000	131843	MDC_ECG_AMPL_ST_V1	MDC	1.7.3.131843	MDC_DIM_MILLI_VOLT
+ST-V2	ST parameter - value ST V2	x100	mv	-10000	131844	MDC_ECG_AMPL_ST_V2	MDC	1.7.3.131844	MDC_DIM_MILLI_VOLT
+ST-V3	ST parameter - value ST V3	x100	mv	-10000	131845	MDC_ECG_AMPL_ST_V3	MDC	1.7.3.131845	MDC_DIM_MILLI_VOLT
+ST-V4	ST parameter - value ST V4	x100	mv	-10000	131846	MDC_ECG_AMPL_ST_V4	MDC	1.7.3.131846	MDC_DIM_MILLI_VOLT
+ST-V5	ST parameter - value ST V5	x100	mv	-10000	131847	MDC_ECG_AMPL_ST_V5	MDC	1.7.3.131847	MDC_DIM_MILLI_VOLT
+ST-V6	ST parameter - value ST V6	x100	mv	-10000	131848	MDC_ECG_AMPL_ST_V6	MDC	1.7.3.131848	MDC_DIM_MILLI_VOLT
+RESP MOUDLE									
+RR	Respiration wave/rate	x1	rpm	-100	151562	MDC_RESP_RATE	MDC	1.14.1.151562	MDC_DIM_RESP_PER_MIN
+"IBP MOUDLE(MODULE 1,CHANNEL 1) "									
+ART_S	Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	150033	MDC_PRESS_BLD_ART_SYS	MDC	1.1.1.150033	MDC_DIM_MMHG
+ART_D	Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	150034	MDC_PRESS_BLD_ART_DIA	MDC	1.1.1.150034	MDC_DIM_MMHG
+ART_M	Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	150035	MDC_PRESS_BLD_ART_MEAN	MDC	1.1.1.150035	MDC_DIM_MMHG
+ART_EXT_S	Extremely Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	2440	COMEN_PRESS_BLD_ART_EXT_SYS	99COMEN	1.1.1.2440	MDC_DIM_MMHG
+ART_EXT_D	Extremely Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	2441	COMEN_PRESS_BLD_ART_EXT_DIA	99COMEN	1.1.1.2441	MDC_DIM_MMHG
+ART_EXT_M	Extremely Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	2442	COMEN_PRESS_BLD_ART_EXT_MEAN	99COMEN	1.1.1.2442	MDC_DIM_MMHG
+PA_S	Specific label - Pulmonary Artery Pressure Systolic	x1	mmhg	-100	150045	MDC_PRESS_BLD_ART_PULM_SYS	MDC	1.1.1.150045	MDC_DIM_MMHG
+PA_D	Specific label - Pulmonary Artery Pressure Diastolic	x1	mmhg	-100	150046	MDC_PRESS_BLD_ART_PULM_DIA	MDC	1.1.1.150046	MDC_DIM_MMHG
+PA_M	Specific label - Pulmonary Artery Pressure Mean	x1	mmhg	-100	150047	MDC_PRESS_BLD_ART_PULM_MEAN	MDC	1.1.1.150047	MDC_DIM_MMHG
+CVP_S	Specific pressure label - Central Venuous Pressure Systolic	x1	mmhg	-100	150085	MDC_PRESS_BLD_VEN_CENT_SYS	MDC	1.1.1.150085	MDC_DIM_MMHG
+CVP_D	Specific pressure label - Central Venuous Pressure Diastolic	x1	mmhg	-100	150086	MDC_PRESS_BLD_VEN_CENT_DIA	MDC	1.1.1.150086	MDC_DIM_MMHG
+CVP_M	Specific pressure label - Central Venuous Pressure Mean	x1	mmhg	-100	150087	MDC_PRESS_BLD_VEN_CENT_MEAN	MDC	1.1.1.150087	MDC_DIM_MMHG
+LAP_S	Specific label - Left Atrial Pressure Systolic	x1	mmhg	-100	150065	MDC_PRESS_BLD_ATR_LEFT_SYS	MDC	1.1.1.150065	MDC_DIM_MMHG
+LAP_D	Specific label - Left Atrial Pressure Diastolic	x1	mmhg	-100	150066	MDC_PRESS_BLD_ATR_LEFT_DIA	MDC	1.1.1.150066	MDC_DIM_MMHG
+LAP_M	Specific label - Left Atrial Pressure Mean	x1	mmhg	-100	150067	MDC_PRESS_BLD_ATR_LEFT_MEAN	MDC	1.1.1.150067	MDC_DIM_MMHG
+RAP_S	Specific Pressure Label - Right Atrial Blood Pressure Systolic	x1	mmhg	-100	150069	MDC_PRESS_BLD_ATR_RIGHT_SYS	MDC	1.1.1.150069	MDC_DIM_MMHG
+RAP_D	Specific Pressure Label - Right Atrial Blood Pressure Diastolic	x1	mmhg	-100	150070	MDC_PRESS_BLD_ATR_RIGHT_DIA	MDC	1.1.1.150070	MDC_DIM_MMHG
+RAP_M	Specific Pressure Label - Right Atrial Blood Pressure Mean	x1	mmhg	-100	150071	MDC_PRESS_BLD_ATR_RIGHT_MEAN	MDC	1.1.1.150071	MDC_DIM_MMHG
+ICP_S	Specific label - Intra Cranial Pressure Systolic	x1	mmhg	-100	153609	MDC_PRESS_INTRA_CRAN_SYS	MDC	1.1.1.153609	MDC_DIM_MMHG
+ICP_D	Specific label - Intra Cranial Pressure Diastolic	x1	mmhg	-100	153610	MDC_PRESS_INTRA_CRAN_DIA	MDC	1.1.1.153610	MDC_DIM_MMHG
+ICP_M	Specific label - Intra Cranial Pressure Mean	x1	mmhg	-100	153611	MDC_PRESS_INTRA_CRAN_MEAN	MDC	1.1.1.153611	MDC_DIM_MMHG
+ICP_CPP	Cpp = Art-M-ICP	x1	mmhg	-100	2443	COMEN_PRESS_CPP	99COMEN	1.1.1.2443	MDC_DIM_MMHG
+P1_S	non-specific label for Pressure 1 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.1.150017	MDC_DIM_MMHG
+P1_D	non-specific label for Pressure 1 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.1.150018	MDC_DIM_MMHG
+P1_M	non-specific label for Pressure 1 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.1.150019	MDC_DIM_MMHG
+P2_S	non-specific label for Pressure 2 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.1.150017	MDC_DIM_MMHG
+P2_D	non-specific label for Pressure 2 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.1.150018	MDC_DIM_MMHG
+P2_M	non-specific label for Pressure 2 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.1.150019	MDC_DIM_MMHG
+LV_S	Left Ventricular Systolic	x1	mmhg	-100	150101	MDC_PRESS_BLD_VENT_LEFT_SYS	MDC	1.1.1.150101	MDC_DIM_MMHG
+LV_D	Left Ventricular Diastolic	x1	mmhg	-100	150102	MDC_PRESS_BLD_VENT_LEFT_DIA	MDC	1.1.1.150102	MDC_DIM_MMHG
+LV_M	Left Ventricular Mean	x1	mmhg	-100	150103	MDC_PRESS_BLD_VENT_LEFT_MEAN	MDC	1.1.1.150103	MDC_DIM_MMHG
+AO_S	Aortic Pressure Systolic	x1	mmhg	-100	150029	MDC_PRESS_BLD_AORT_SYS	MDC	1.1.1.150029	MDC_DIM_MMHG
+AO_D	Aortic Pressure Diastolic	x1	mmhg	-100	150030	MDC_PRESS_BLD_AORT_DIA	MDC	1.1.1.150030	MDC_DIM_MMHG
+AO_M	Aortic Pressure Mean	x1	mmhg	-100	150031	MDC_PRESS_BLD_AORT_MEAN	MDC	1.1.1.150031	MDC_DIM_MMHG
+UAP_S	Umbilical Arterial Pressure Systolic	x1	mmhg	-100	150057	MDC_PRESS_BLD_ART_UMB_SYS	MDC	1.1.1.150057	MDC_DIM_MMHG
+UAP_D	Umbilical Arterial Pressure Diastolic 	x1	mmhg	-100	150058	MDC_PRESS_BLD_ART_UMB_DIA	MDC	1.1.1.150058	MDC_DIM_MMHG
+UAP_M	Umbilical Arterial Pressure  Mean	x1	mmhg	-100	150059	MDC_PRESS_BLD_ART_UMB_MEAN	MDC	1.1.1.150059	MDC_DIM_MMHG
+BAP_S	Brachial Arterial Pressure Systolic	x1	mmhg	-100	150037	MDC_PRESS_BLD_ART_ABP_SYS	MDC	1.1.1.150037	MDC_DIM_MMHG
+BAP_D	Brachial Arterial Pressure Diastolic 	x1	mmhg	-100	150038	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.1.150038	MDC_DIM_MMHG
+BAP_M	Brachial Arterial Pressure Mean	x1	mmhg	-100	150039	MDC_PRESS_BLD_ART_ABP_MEAN	MDC	1.1.1.150039	MDC_DIM_MMHG
+FAP_S	Femoral Arterial Pressure Systolic 	x1	mmhg	-100	150649	MDC_PRESS_BLD_ART_FEMORAL_SYS	MDC	1.1.1.150649	MDC_DIM_MMHG
+FAP_D	Femoral Arterial Pressure Diastolic 	x1	mmhg	-100	150650	MDC_PRESS_BLD_ART_FEMORAL_DIA	MDC	1.1.1.150650	MDC_DIM_MMHG
+FAP_M	Femoral Arterial Pressure Mean	x1	mmhg	-100	150651	MDC_PRESS_BLD_ART_FEMORAL_MEAN	MDC	1.1.1.150651	MDC_DIM_MMHG
+UVP_S	Umbilical Venous Pressure Systolic 	x1	mmhg	-100	150089	MDC_PRESS_BLD_VEN_UMB_SYS	MDC	1.1.1.150089	MDC_DIM_MMHG
+UVP_D	Umbilical Venous Pressure Diastolic 	x1	mmhg	-100	150090	MDC_PRESS_BLD_VEN_UMB_DIA	MDC	1.1.1.150090	MDC_DIM_MMHG
+UVP_M	Umbilical Venous Pressure Mean 	x1	mmhg	-100	150091	MDC_PRESS_BLD_VEN_UMB_MEAN	MDC	1.1.1.150091	MDC_DIM_MMHG
+IAP_S	Intra-abdominal Pressure Systolic 	x1	mmhg	-100	101	COMEN_PRESS_INTRA_ABDOM_SYS	99COMEN	1.1.1.101	MDC_DIM_MMHG
+IAP_D	Intra-abdominal Pressure Diastolic  	x1	mmhg	-100	102	COMEN_PRESS_INTRA_ABDOM_DIA	99COMEN	1.1.1.102	MDC_DIM_MMHG
+IAP_M	Intra-abdominal Pressure Mean 	x1	mmhg	-100	103	COMEN_PRESS_INTRA_ABDOM_MEAN	99COMEN	1.1.1.103	MDC_DIM_MMHG
+P3_S	non-specific label for Pressure 3 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.1.150017	MDC_DIM_MMHG
+P3_D	non-specific label for Pressure 3 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.1.150018	MDC_DIM_MMHG
+P3_M	non-specific label for Pressure 3 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.1.150019	MDC_DIM_MMHG
+P4_S	non-specific label for Pressure 4 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.1.150017	MDC_DIM_MMHG
+P4_D	non-specific label for Pressure 4 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.1.150018	MDC_DIM_MMHG
+P4_M	non-specific label for Pressure 4 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.1.150019	MDC_DIM_MMHG
+"IBP MOUDLE(MODULE 1,CHANNEL 2)"									
+ART_S_2	Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	150033	MDC_PRESS_BLD_ART_SYS	MDC	1.1.2.150033	MDC_DIM_MMHG
+ART_D_2	Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	150034	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.2.150034	MDC_DIM_MMHG
+ART_M_2	Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	150035	MDC_PRESS_BLD_ART_MEAN	MDC	1.1.2.150035	MDC_DIM_MMHG
+ART_EXT_S_2	Extremely Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	2440	COMEN_PRESS_BLD_ART_EXT_SYS	99COMEN	1.1.2.2440	MDC_DIM_MMHG
+ART_EXT_D_2	Extremely Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	2441	COMEN_PRESS_BLD_ART_EXT_DIA	99COMEN	1.1.2.2441	MDC_DIM_MMHG
+ART_EXT_M_2	Extremely Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	2442	COMEN_PRESS_BLD_ART_EXT_MEAN	99COMEN	1.1.2.2442	MDC_DIM_MMHG
+PA_S_2	Specific label - Pulmonary Artery Pressure Systolic	x1	mmhg	-100	150045	MDC_PRESS_BLD_ART_PULM_SYS	MDC	1.1.2.150045	MDC_DIM_MMHG
+PA_D_2	Specific label - Pulmonary Artery Pressure Diastolic	x1	mmhg	-100	150046	MDC_PRESS_BLD_ART_PULM_DIA	MDC	1.1.2.150046	MDC_DIM_MMHG
+PA_M_2	Specific label - Pulmonary Artery Pressure Mean	x1	mmhg	-100	150047	MDC_PRESS_BLD_ART_PULM_MEAN	MDC	1.1.2.150047	MDC_DIM_MMHG
+CVP_S_2	Specific pressure label - Central Venuous Pressure Systolic	x1	mmhg	-100	150085	MDC_PRESS_BLD_VEN_CENT_SYS	MDC	1.1.2.150085	MDC_DIM_MMHG
+CVP_D_2	Specific pressure label - Central Venuous Pressure Diastolic	x1	mmhg	-100	150086	MDC_PRESS_BLD_VEN_CENT_DIA	MDC	1.1.2.150086	MDC_DIM_MMHG
+CVP_M_2	Specific pressure label - Central Venuous Pressure Mean	x1	mmhg	-100	150087	MDC_PRESS_BLD_VEN_CENT_MEAN	MDC	1.1.2.150087	MDC_DIM_MMHG
+LAP_S_2	Specific label - Left Atrial Pressure Systolic	x1	mmhg	-100	150065	MDC_PRESS_BLD_ATR_LEFT_SYS	MDC	1.1.2.150065	MDC_DIM_MMHG
+LAP_D_2	Specific label - Left Atrial Pressure Diastolic	x1	mmhg	-100	150066	MDC_PRESS_BLD_ATR_LEFT_DIA	MDC	1.1.2.150066	MDC_DIM_MMHG
+LAP_M_2	Specific label - Left Atrial Pressure Mean	x1	mmhg	-100	150067	MDC_PRESS_BLD_ATR_LEFT_MEAN	MDC	1.1.2.150067	MDC_DIM_MMHG
+RAP_S_2	Specific Pressure Label - Right Atrial Blood Pressure Systolic	x1	mmhg	-100	150069	MDC_PRESS_BLD_ATR_RIGHT_SYS	MDC	1.1.2.150069	MDC_DIM_MMHG
+RAP_D_2	Specific Pressure Label - Right Atrial Blood Pressure Diastolic	x1	mmhg	-100	150070	MDC_PRESS_BLD_ATR_RIGHT_DIA	MDC	1.1.2.150070	MDC_DIM_MMHG
+RAP_M_2	Specific Pressure Label - Right Atrial Blood Pressure Mean	x1	mmhg	-100	150071	MDC_PRESS_BLD_ATR_RIGHT_MEAN	MDC	1.1.2.150071	MDC_DIM_MMHG
+ICP_S_2	Specific label - Intra Cranial Pressure Systolic	x1	mmhg	-100	153609	MDC_PRESS_INTRA_CRAN_SYS	MDC	1.1.2.153609	MDC_DIM_MMHG
+ICP_D_2	Specific label - Intra Cranial Pressure Diastolic	x1	mmhg	-100	153610	MDC_PRESS_INTRA_CRAN_DIA	MDC	1.1.2.153610	MDC_DIM_MMHG
+ICP_M_2	Specific label - Intra Cranial Pressure Mean	x1	mmhg	-100	153611	MDC_PRESS_INTRA_CRAN_MEAN	MDC	1.1.2.153611	MDC_DIM_MMHG
+ICP_CPP_2	Cpp = Art-M-ICP	x1	mmhg	-100	2443	COMEN_PRESS_CPP	99COMEN	1.1.2.2443	MDC_DIM_MMHG
+P1_S_2	non-specific label for Pressure 1 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.2.150017	MDC_DIM_MMHG
+P1_D_2	non-specific label for Pressure 1 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.2.150018	MDC_DIM_MMHG
+P1_M_2	non-specific label for Pressure 1 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.2.150019	MDC_DIM_MMHG
+P2_S_2	non-specific label for Pressure 2 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.2.150017	MDC_DIM_MMHG
+P2_D_2	non-specific label for Pressure 2 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.2.150018	MDC_DIM_MMHG
+P2_M_2	non-specific label for Pressure 2 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.2.150019	MDC_DIM_MMHG
+LV_S_2	Left Ventricular Systolic	x1	mmhg	-100	150101	MDC_PRESS_BLD_VENT_LEFT_SYS	MDC	1.1.2.150101	MDC_DIM_MMHG
+LV_D_2	Left Ventricular Diastolic	x1	mmhg	-100	150102	MDC_PRESS_BLD_VENT_LEFT_DIA	MDC	1.1.2.150102	MDC_DIM_MMHG
+LV_M_2	Left Ventricular Mean	x1	mmhg	-100	150103	MDC_PRESS_BLD_VENT_LEFT_MEAN	MDC	1.1.2.150103	MDC_DIM_MMHG
+AO_S_2	Aortic Pressure Systolic	x1	mmhg	-100	150029	MDC_PRESS_BLD_AORT_SYS	MDC	1.1.2.150029	MDC_DIM_MMHG
+AO_D_2	Aortic Pressure Diastolic	x1	mmhg	-100	150030	MDC_PRESS_BLD_AORT_DIA	MDC	1.1.2.150030	MDC_DIM_MMHG
+AO_M_2	Aortic Pressure Mean	x1	mmhg	-100	150031	MDC_PRESS_BLD_AORT_MEAN	MDC	1.1.2.150031	MDC_DIM_MMHG
+UAP_S_2	Umbilical Arterial Pressure Systolic	x1	mmhg	-100	150057	MDC_PRESS_BLD_ART_UMB_SYS	MDC	1.1.2.150057	MDC_DIM_MMHG
+UAP_D_2	Umbilical Arterial Pressure Diastolic 	x1	mmhg	-100	150058	MDC_PRESS_BLD_ART_UMB_DIA	MDC	1.1.2.150058	MDC_DIM_MMHG
+UAP_M_2	Umbilical Arterial Pressure  Mean	x1	mmhg	-100	150059	MDC_PRESS_BLD_ART_UMB_MEAN	MDC	1.1.2.150059	MDC_DIM_MMHG
+BAP_S_2	Brachial Arterial Pressure Systolic	x1	mmhg	-100	150037	MDC_PRESS_BLD_ART_ABP_SYS	MDC	1.1.2.150037	MDC_DIM_MMHG
+BAP_D_2	Brachial Arterial Pressure Diastolic 	x1	mmhg	-100	150038	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.2.150038	MDC_DIM_MMHG
+BAP_M_2	Brachial Arterial Pressure Mean	x1	mmhg	-100	150039	MDC_PRESS_BLD_ART_ABP_MEAN	MDC	1.1.2.150039	MDC_DIM_MMHG
+FAP_S_2	Femoral Arterial Pressure Systolic 	x1	mmhg	-100	150649	MDC_PRESS_BLD_ART_FEMORAL_SYS	MDC	1.1.2.150649	MDC_DIM_MMHG
+FAP_D_2	Femoral Arterial Pressure Diastolic 	x1	mmhg	-100	150650	MDC_PRESS_BLD_ART_FEMORAL_DIA	MDC	1.1.2.150650	MDC_DIM_MMHG
+FAP_M_2	Femoral Arterial Pressure Mean	x1	mmhg	-100	150651	MDC_PRESS_BLD_ART_FEMORAL_MEAN	MDC	1.1.2.150651	MDC_DIM_MMHG
+UVP_S_2	Umbilical Venous Pressure Systolic 	x1	mmhg	-100	150089	MDC_PRESS_BLD_VEN_UMB_SYS	MDC	1.1.2.150089	MDC_DIM_MMHG
+UVP_D_2	Umbilical Venous Pressure Diastolic 	x1	mmhg	-100	150090	MDC_PRESS_BLD_VEN_UMB_DIA	MDC	1.1.2.150090	MDC_DIM_MMHG
+UVP_M_2	Umbilical Venous Pressure Mean 	x1	mmhg	-100	150091	MDC_PRESS_BLD_VEN_UMB_MEAN	MDC	1.1.2.150091	MDC_DIM_MMHG
+IAP_S_2	Intra-abdominal Pressure Systolic 	x1	mmhg	-100	101	COMEN_PRESS_INTRA_ABDOM_SYS	99COMEN	1.1.2.101	MDC_DIM_MMHG
+IAP_D_2	Intra-abdominal Pressure Diastolic  	x1	mmhg	-100	102	COMEN_PRESS_INTRA_ABDOM_DIA	99COMEN	1.1.2.102	MDC_DIM_MMHG
+IAP_M_2	Intra-abdominal Pressure Mean 	x1	mmhg	-100	103	COMEN_PRESS_INTRA_ABDOM_MEAN	99COMEN	1.1.2.103	MDC_DIM_MMHG
+P3_S_2	non-specific label for Pressure 3 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.2.150017	MDC_DIM_MMHG
+P3_D_2	non-specific label for Pressure 3 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.2.150018	MDC_DIM_MMHG
+P3_M_2	non-specific label for Pressure 3 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.2.150019	MDC_DIM_MMHG
+P4_S_2	non-specific label for Pressure 4 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.2.150017	MDC_DIM_MMHG
+P4_D_2	non-specific label for Pressure 4 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.2.150018	MDC_DIM_MMHG
+P4_M_2	non-specific label for Pressure 4 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.2.150019	MDC_DIM_MMHG
+"IBP MOUDLE(MODULE 2,CHANNEL 1)"									
+ART_S_3	Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	150033	MDC_PRESS_BLD_ART_SYS	MDC	1.1.3.150033	MDC_DIM_MMHG
+ART_D_3	Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	150034	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.3.150034	MDC_DIM_MMHG
+ART_M_3	Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	150035	MDC_PRESS_BLD_ART_MEAN	MDC	1.1.3.150035	MDC_DIM_MMHG
+ART_EXT_S_3	Extremely Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	2440	COMEN_PRESS_BLD_ART_EXT_SYS	99COMEN	1.1.3.2440	MDC_DIM_MMHG
+ART_EXT_D_3	Extremely Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	2441	COMEN_PRESS_BLD_ART_EXT_DIA	99COMEN	1.1.3.2441	MDC_DIM_MMHG
+ART_EXT_M_3	Extremely Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	2442	COMEN_PRESS_BLD_ART_EXT_MEAN	99COMEN	1.1.3.2442	MDC_DIM_MMHG
+PA_S_3	Specific label - Pulmonary Artery Pressure Systolic	x1	mmhg	-100	150045	MDC_PRESS_BLD_ART_PULM_SYS	MDC	1.1.3.150045	MDC_DIM_MMHG
+PA_D_3	Specific label - Pulmonary Artery Pressure Diastolic	x1	mmhg	-100	150046	MDC_PRESS_BLD_ART_PULM_DIA	MDC	1.1.3.150046	MDC_DIM_MMHG
+PA_M_3	Specific label - Pulmonary Artery Pressure Mean	x1	mmhg	-100	150047	MDC_PRESS_BLD_ART_PULM_MEAN	MDC	1.1.3.150047	MDC_DIM_MMHG
+CVP_S_3	Specific pressure label - Central Venuous Pressure Systolic	x1	mmhg	-100	150085	MDC_PRESS_BLD_VEN_CENT_SYS	MDC	1.1.3.150085	MDC_DIM_MMHG
+CVP_D_3	Specific pressure label - Central Venuous Pressure Diastolic	x1	mmhg	-100	150086	MDC_PRESS_BLD_VEN_CENT_DIA	MDC	1.1.3.150086	MDC_DIM_MMHG
+CVP_M_3	Specific pressure label - Central Venuous Pressure Mean	x1	mmhg	-100	150087	MDC_PRESS_BLD_VEN_CENT_MEAN	MDC	1.1.3.150087	MDC_DIM_MMHG
+LAP_S_3	Specific label - Left Atrial Pressure Systolic	x1	mmhg	-100	150065	MDC_PRESS_BLD_ATR_LEFT_SYS	MDC	1.1.3.150065	MDC_DIM_MMHG
+LAP_D_3	Specific label - Left Atrial Pressure Diastolic	x1	mmhg	-100	150066	MDC_PRESS_BLD_ATR_LEFT_DIA	MDC	1.1.3.150066	MDC_DIM_MMHG
+LAP_M_3	Specific label - Left Atrial Pressure Mean	x1	mmhg	-100	150067	MDC_PRESS_BLD_ATR_LEFT_MEAN	MDC	1.1.3.150067	MDC_DIM_MMHG
+RAP_S_3	Specific Pressure Label - Right Atrial Blood Pressure Systolic	x1	mmhg	-100	150069	MDC_PRESS_BLD_ATR_RIGHT_SYS	MDC	1.1.3.150069	MDC_DIM_MMHG
+RAP_D_3	Specific Pressure Label - Right Atrial Blood Pressure Diastolic	x1	mmhg	-100	150070	MDC_PRESS_BLD_ATR_RIGHT_DIA	MDC	1.1.3.150070	MDC_DIM_MMHG
+RAP_M_3	Specific Pressure Label - Right Atrial Blood Pressure Mean	x1	mmhg	-100	150071	MDC_PRESS_BLD_ATR_RIGHT_MEAN	MDC	1.1.3.150071	MDC_DIM_MMHG
+ICP_S_3	Specific label - Intra Cranial Pressure Systolic	x1	mmhg	-100	153609	MDC_PRESS_INTRA_CRAN_SYS	MDC	1.1.3.153609	MDC_DIM_MMHG
+ICP_D_3	Specific label - Intra Cranial Pressure Diastolic	x1	mmhg	-100	153610	MDC_PRESS_INTRA_CRAN_DIA	MDC	1.1.3.153610	MDC_DIM_MMHG
+ICP_M_3	Specific label - Intra Cranial Pressure Mean	x1	mmhg	-100	153611	MDC_PRESS_INTRA_CRAN_MEAN	MDC	1.1.3.153611	MDC_DIM_MMHG
+ICP_CPP_3	Cpp = Art-M-ICP	x1	mmhg	-100	2443	COMEN_PRESS_CPP	99COMEN	1.1.3.2443	MDC_DIM_MMHG
+P1_S_3	non-specific label for Pressure 1 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.3.150017	MDC_DIM_MMHG
+P1_D_3	non-specific label for Pressure 1 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.3.150018	MDC_DIM_MMHG
+P1_M_3	non-specific label for Pressure 1 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.3.150019	MDC_DIM_MMHG
+P2_S_3	non-specific label for Pressure 2 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.3.150017	MDC_DIM_MMHG
+P2_D_3	non-specific label for Pressure 2 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.3.150018	MDC_DIM_MMHG
+P2_M_3	non-specific label for Pressure 2 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.3.150019	MDC_DIM_MMHG
+LV_S_3	Left Ventricular Systolic	x1	mmhg	-100	150101	MDC_PRESS_BLD_VENT_LEFT_SYS	MDC	1.1.3.150101	MDC_DIM_MMHG
+LV_D_3	Left Ventricular Diastolic	x1	mmhg	-100	150102	MDC_PRESS_BLD_VENT_LEFT_DIA	MDC	1.1.3.150102	MDC_DIM_MMHG
+LV_M_3	Left Ventricular Mean	x1	mmhg	-100	150103	MDC_PRESS_BLD_VENT_LEFT_MEAN	MDC	1.1.3.150103	MDC_DIM_MMHG
+AO_S_3	Aortic Pressure Systolic	x1	mmhg	-100	150029	MDC_PRESS_BLD_AORT_SYS	MDC	1.1.3.150029	MDC_DIM_MMHG
+AO_D_3	Aortic Pressure Diastolic	x1	mmhg	-100	150030	MDC_PRESS_BLD_AORT_DIA	MDC	1.1.3.150030	MDC_DIM_MMHG
+AO_M_3	Aortic Pressure Mean	x1	mmhg	-100	150031	MDC_PRESS_BLD_AORT_MEAN	MDC	1.1.3.150031	MDC_DIM_MMHG
+UAP_S_3	Umbilical Arterial Pressure Systolic	x1	mmhg	-100	150057	MDC_PRESS_BLD_ART_UMB_SYS	MDC	1.1.3.150057	MDC_DIM_MMHG
+UAP_D_3	Umbilical Arterial Pressure Diastolic 	x1	mmhg	-100	150058	MDC_PRESS_BLD_ART_UMB_DIA	MDC	1.1.3.150058	MDC_DIM_MMHG
+UAP_M_3	Umbilical Arterial Pressure  Mean	x1	mmhg	-100	150059	MDC_PRESS_BLD_ART_UMB_MEAN	MDC	1.1.3.150059	MDC_DIM_MMHG
+BAP_S_3	Brachial Arterial Pressure Systolic	x1	mmhg	-100	150037	MDC_PRESS_BLD_ART_ABP_SYS	MDC	1.1.3.150037	MDC_DIM_MMHG
+BAP_D_3	Brachial Arterial Pressure Diastolic 	x1	mmhg	-100	150038	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.3.150038	MDC_DIM_MMHG
+BAP_M_3	Brachial Arterial Pressure Mean	x1	mmhg	-100	150039	MDC_PRESS_BLD_ART_ABP_MEAN	MDC	1.1.3.150039	MDC_DIM_MMHG
+FAP_S_3	Femoral Arterial Pressure Systolic 	x1	mmhg	-100	150649	MDC_PRESS_BLD_ART_FEMORAL_SYS	MDC	1.1.3.150649	MDC_DIM_MMHG
+FAP_D_3	Femoral Arterial Pressure Diastolic 	x1	mmhg	-100	150650	MDC_PRESS_BLD_ART_FEMORAL_DIA	MDC	1.1.3.150650	MDC_DIM_MMHG
+FAP_M_3	Femoral Arterial Pressure Mean	x1	mmhg	-100	150651	MDC_PRESS_BLD_ART_FEMORAL_MEAN	MDC	1.1.3.150651	MDC_DIM_MMHG
+UVP_S_3	Umbilical Venous Pressure Systolic 	x1	mmhg	-100	150089	MDC_PRESS_BLD_VEN_UMB_SYS	MDC	1.1.3.150089	MDC_DIM_MMHG
+UVP_D_3	Umbilical Venous Pressure Diastolic 	x1	mmhg	-100	150090	MDC_PRESS_BLD_VEN_UMB_DIA	MDC	1.1.3.150090	MDC_DIM_MMHG
+UVP_M_3	Umbilical Venous Pressure Mean 	x1	mmhg	-100	150091	MDC_PRESS_BLD_VEN_UMB_MEAN	MDC	1.1.3.150091	MDC_DIM_MMHG
+IAP_S_3	Intra-abdominal Pressure Systolic 	x1	mmhg	-100	101	COMEN_PRESS_INTRA_ABDOM_SYS	99COMEN	1.1.3.101	MDC_DIM_MMHG
+IAP_D_3	Intra-abdominal Pressure Diastolic  	x1	mmhg	-100	102	COMEN_PRESS_INTRA_ABDOM_DIA	99COMEN	1.1.3.102	MDC_DIM_MMHG
+IAP_M_3	Intra-abdominal Pressure Mean 	x1	mmhg	-100	103	COMEN_PRESS_INTRA_ABDOM_MEAN	99COMEN	1.1.3.103	MDC_DIM_MMHG
+P3_S_3	non-specific label for Pressure 3 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.3.150017	MDC_DIM_MMHG
+P3_D_3	non-specific label for Pressure 3 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.3.150018	MDC_DIM_MMHG
+P3_M_3	non-specific label for Pressure 3 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.3.150019	MDC_DIM_MMHG
+P4_S_3	non-specific label for Pressure 4 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.3.150017	MDC_DIM_MMHG
+P4_D_3	non-specific label for Pressure 4 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.3.150018	MDC_DIM_MMHG
+P4_M_3	non-specific label for Pressure 4 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.3.150019	MDC_DIM_MMHG
+"IBP MOUDLE(MODULE 2,CHANNEL 2)"									
+ART_S_4	Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	150033	MDC_PRESS_BLD_ART_SYS	MDC	1.1.4.150033	MDC_DIM_MMHG
+ART_D_4	Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	150034	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.4.150034	MDC_DIM_MMHG
+ART_M_4	Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	150035	MDC_PRESS_BLD_ART_MEAN	MDC	1.1.4.150035	MDC_DIM_MMHG
+ART_EXT_S_4	Extremely Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	2440	COMEN_PRESS_BLD_ART_EXT_SYS	99COMEN	1.1.4.2440	MDC_DIM_MMHG
+ART_EXT_D_4	Extremely Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	2441	COMEN_PRESS_BLD_ART_EXT_DIA	99COMEN	1.1.4.2441	MDC_DIM_MMHG
+ART_EXT_M_4	Extremely Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	2442	COMEN_PRESS_BLD_ART_EXT_MEAN	99COMEN	1.1.4.2442	MDC_DIM_MMHG
+PA_S_4	Specific label - Pulmonary Artery Pressure Systolic	x1	mmhg	-100	150045	MDC_PRESS_BLD_ART_PULM_SYS	MDC	1.1.4.150045	MDC_DIM_MMHG
+PA_D_4	Specific label - Pulmonary Artery Pressure Diastolic	x1	mmhg	-100	150046	MDC_PRESS_BLD_ART_PULM_DIA	MDC	1.1.4.150046	MDC_DIM_MMHG
+PA_M_4	Specific label - Pulmonary Artery Pressure Mean	x1	mmhg	-100	150047	MDC_PRESS_BLD_ART_PULM_MEAN	MDC	1.1.4.150047	MDC_DIM_MMHG
+CVP_S_4	Specific pressure label - Central Venuous Pressure Systolic	x1	mmhg	-100	150085	MDC_PRESS_BLD_VEN_CENT_SYS	MDC	1.1.4.150085	MDC_DIM_MMHG
+CVP_D_4	Specific pressure label - Central Venuous Pressure Diastolic	x1	mmhg	-100	150086	MDC_PRESS_BLD_VEN_CENT_DIA	MDC	1.1.4.150086	MDC_DIM_MMHG
+CVP_M_4	Specific pressure label - Central Venuous Pressure Mean	x1	mmhg	-100	150087	MDC_PRESS_BLD_VEN_CENT_MEAN	MDC	1.1.4.150087	MDC_DIM_MMHG
+LAP_S_4	Specific label - Left Atrial Pressure Systolic	x1	mmhg	-100	150065	MDC_PRESS_BLD_ATR_LEFT_SYS	MDC	1.1.4.150065	MDC_DIM_MMHG
+LAP_D_4	Specific label - Left Atrial Pressure Diastolic	x1	mmhg	-100	150066	MDC_PRESS_BLD_ATR_LEFT_DIA	MDC	1.1.4.150066	MDC_DIM_MMHG
+LAP_M_4	Specific label - Left Atrial Pressure Mean	x1	mmhg	-100	150067	MDC_PRESS_BLD_ATR_LEFT_MEAN	MDC	1.1.4.150067	MDC_DIM_MMHG
+RAP_S_4	Specific Pressure Label - Right Atrial Blood Pressure Systolic	x1	mmhg	-100	150069	MDC_PRESS_BLD_ATR_RIGHT_SYS	MDC	1.1.4.150069	MDC_DIM_MMHG
+RAP_D_4	Specific Pressure Label - Right Atrial Blood Pressure Diastolic	x1	mmhg	-100	150070	MDC_PRESS_BLD_ATR_RIGHT_DIA	MDC	1.1.4.150070	MDC_DIM_MMHG
+RAP_M_4	Specific Pressure Label - Right Atrial Blood Pressure Mean	x1	mmhg	-100	150071	MDC_PRESS_BLD_ATR_RIGHT_MEAN	MDC	1.1.4.150071	MDC_DIM_MMHG
+ICP_S_4	Specific label - Intra Cranial Pressure Systolic	x1	mmhg	-100	153609	MDC_PRESS_INTRA_CRAN_SYS	MDC	1.1.4.153609	MDC_DIM_MMHG
+ICP_D_4	Specific label - Intra Cranial Pressure Diastolic	x1	mmhg	-100	153610	MDC_PRESS_INTRA_CRAN_DIA	MDC	1.1.4.153610	MDC_DIM_MMHG
+ICP_M_4	Specific label - Intra Cranial Pressure Mean	x1	mmhg	-100	153611	MDC_PRESS_INTRA_CRAN_MEAN	MDC	1.1.4.153611	MDC_DIM_MMHG
+ICP_CPP_4	Cpp = Art-M-ICP	x1	mmhg	-100	2443	COMEN_PRESS_CPP	99COMEN	1.1.4.2443	MDC_DIM_MMHG
+P1_S_4	non-specific label for Pressure 1 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.4.150017	MDC_DIM_MMHG
+P1_D_4	non-specific label for Pressure 1 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.4.150018	MDC_DIM_MMHG
+P1_M_4	non-specific label for Pressure 1 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.4.150019	MDC_DIM_MMHG
+P2_S_4	non-specific label for Pressure 2 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.4.150017	MDC_DIM_MMHG
+P2_D_4	non-specific label for Pressure 2 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.4.150018	MDC_DIM_MMHG
+P2_M_4	non-specific label for Pressure 2 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.4.150019	MDC_DIM_MMHG
+LV_S_4	Left Ventricular Systolic	x1	mmhg	-100	150101	MDC_PRESS_BLD_VENT_LEFT_SYS	MDC	1.1.4.150101	MDC_DIM_MMHG
+LV_D_4	Left Ventricular Diastolic	x1	mmhg	-100	150102	MDC_PRESS_BLD_VENT_LEFT_DIA	MDC	1.1.4.150102	MDC_DIM_MMHG
+LV_M_4	Left Ventricular Mean	x1	mmhg	-100	150103	MDC_PRESS_BLD_VENT_LEFT_MEAN	MDC	1.1.4.150103	MDC_DIM_MMHG
+AO_S_4	Aortic Pressure Systolic	x1	mmhg	-100	150029	MDC_PRESS_BLD_AORT_SYS	MDC	1.1.4.150029	MDC_DIM_MMHG
+AO_D_4	Aortic Pressure Diastolic	x1	mmhg	-100	150030	MDC_PRESS_BLD_AORT_DIA	MDC	1.1.4.150030	MDC_DIM_MMHG
+AO_M_4	Aortic Pressure Mean	x1	mmhg	-100	150031	MDC_PRESS_BLD_AORT_MEAN	MDC	1.1.4.150031	MDC_DIM_MMHG
+UAP_S_4	Umbilical Arterial Pressure Systolic	x1	mmhg	-100	150057	MDC_PRESS_BLD_ART_UMB_SYS	MDC	1.1.4.150057	MDC_DIM_MMHG
+UAP_D_4	Umbilical Arterial Pressure Diastolic 	x1	mmhg	-100	150058	MDC_PRESS_BLD_ART_UMB_DIA	MDC	1.1.4.150058	MDC_DIM_MMHG
+UAP_M_4	Umbilical Arterial Pressure  Mean	x1	mmhg	-100	150059	MDC_PRESS_BLD_ART_UMB_MEAN	MDC	1.1.4.150059	MDC_DIM_MMHG
+BAP_S_4	Brachial Arterial Pressure Systolic	x1	mmhg	-100	150037	MDC_PRESS_BLD_ART_ABP_SYS	MDC	1.1.4.150037	MDC_DIM_MMHG
+BAP_D_4	Brachial Arterial Pressure Diastolic 	x1	mmhg	-100	150038	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.4.150038	MDC_DIM_MMHG
+BAP_M_4	Brachial Arterial Pressure Mean	x1	mmhg	-100	150039	MDC_PRESS_BLD_ART_ABP_MEAN	MDC	1.1.4.150039	MDC_DIM_MMHG
+FAP_S_4	Femoral Arterial Pressure Systolic 	x1	mmhg	-100	150649	MDC_PRESS_BLD_ART_FEMORAL_SYS	MDC	1.1.4.150649	MDC_DIM_MMHG
+FAP_D_4	Femoral Arterial Pressure Diastolic 	x1	mmhg	-100	150650	MDC_PRESS_BLD_ART_FEMORAL_DIA	MDC	1.1.4.150650	MDC_DIM_MMHG
+FAP_M_4	Femoral Arterial Pressure Mean	x1	mmhg	-100	150651	MDC_PRESS_BLD_ART_FEMORAL_MEAN	MDC	1.1.4.150651	MDC_DIM_MMHG
+UVP_S_4	Umbilical Venous Pressure Systolic 	x1	mmhg	-100	150089	MDC_PRESS_BLD_VEN_UMB_SYS	MDC	1.1.4.150089	MDC_DIM_MMHG
+UVP_D_4	Umbilical Venous Pressure Diastolic 	x1	mmhg	-100	150090	MDC_PRESS_BLD_VEN_UMB_DIA	MDC	1.1.4.150090	MDC_DIM_MMHG
+UVP_M_4	Umbilical Venous Pressure Mean 	x1	mmhg	-100	150091	MDC_PRESS_BLD_VEN_UMB_MEAN	MDC	1.1.4.150091	MDC_DIM_MMHG
+IAP_S_4	Intra-abdominal Pressure Systolic 	x1	mmhg	-100	101	COMEN_PRESS_INTRA_ABDOM_SYS	99COMEN	1.1.4.101	MDC_DIM_MMHG
+IAP_D_4	Intra-abdominal Pressure Diastolic  	x1	mmhg	-100	102	COMEN_PRESS_INTRA_ABDOM_DIA	99COMEN	1.1.4.102	MDC_DIM_MMHG
+IAP_M_4	Intra-abdominal Pressure Mean 	x1	mmhg	-100	103	COMEN_PRESS_INTRA_ABDOM_MEAN	99COMEN	1.1.4.103	MDC_DIM_MMHG
+P3_S_4	non-specific label for Pressure 3 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.4.150017	MDC_DIM_MMHG
+P3_D_4	non-specific label for Pressure 3 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.4.150018	MDC_DIM_MMHG
+P3_M_4	non-specific label for Pressure 3 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.4.150019	MDC_DIM_MMHG
+P4_S_4	non-specific label for Pressure 4 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.4.150017	MDC_DIM_MMHG
+P4_D_4	non-specific label for Pressure 4 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.4.150018	MDC_DIM_MMHG
+P4_M_4	non-specific label for Pressure 4 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.4.150019	MDC_DIM_MMHG
+"IBP MOUDLE(MODULE 3,CHANNEL 1)"									
+ART_S_5	Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	150033	MDC_PRESS_BLD_ART_SYS	MDC	1.1.5.150033	MDC_DIM_MMHG
+ART_D_5	Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	150034	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.5.150034	MDC_DIM_MMHG
+ART_M_5	Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	150035	MDC_PRESS_BLD_ART_MEAN	MDC	1.1.5.150035	MDC_DIM_MMHG
+ART_EXT_S_5	Extremely Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	2440	COMEN_PRESS_BLD_ART_EXT_SYS	99COMEN	1.1.5.2440	MDC_DIM_MMHG
+ART_EXT_D_5	Extremely Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	2441	COMEN_PRESS_BLD_ART_EXT_DIA	99COMEN	1.1.5.2441	MDC_DIM_MMHG
+ART_EXT_M_5	Extremely Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	2442	COMEN_PRESS_BLD_ART_EXT_MEAN	99COMEN	1.1.5.2442	MDC_DIM_MMHG
+PA_S_5	Specific label - Pulmonary Artery Pressure Systolic	x1	mmhg	-100	150045	MDC_PRESS_BLD_ART_PULM_SYS	MDC	1.1.5.150045	MDC_DIM_MMHG
+PA_D_5	Specific label - Pulmonary Artery Pressure Diastolic	x1	mmhg	-100	150046	MDC_PRESS_BLD_ART_PULM_DIA	MDC	1.1.5.150046	MDC_DIM_MMHG
+PA_M_5	Specific label - Pulmonary Artery Pressure Mean	x1	mmhg	-100	150047	MDC_PRESS_BLD_ART_PULM_MEAN	MDC	1.1.5.150047	MDC_DIM_MMHG
+CVP_S_5	Specific pressure label - Central Venuous Pressure Systolic	x1	mmhg	-100	150085	MDC_PRESS_BLD_VEN_CENT_SYS	MDC	1.1.5.150085	MDC_DIM_MMHG
+CVP_D_5	Specific pressure label - Central Venuous Pressure Diastolic	x1	mmhg	-100	150086	MDC_PRESS_BLD_VEN_CENT_DIA	MDC	1.1.5.150086	MDC_DIM_MMHG
+CVP_M_5	Specific pressure label - Central Venuous Pressure Mean	x1	mmhg	-100	150087	MDC_PRESS_BLD_VEN_CENT_MEAN	MDC	1.1.5.150087	MDC_DIM_MMHG
+LAP_S_5	Specific label - Left Atrial Pressure Systolic	x1	mmhg	-100	150065	MDC_PRESS_BLD_ATR_LEFT_SYS	MDC	1.1.5.150065	MDC_DIM_MMHG
+LAP_D_5	Specific label - Left Atrial Pressure Diastolic	x1	mmhg	-100	150066	MDC_PRESS_BLD_ATR_LEFT_DIA	MDC	1.1.5.150066	MDC_DIM_MMHG
+LAP_M_5	Specific label - Left Atrial Pressure Mean	x1	mmhg	-100	150067	MDC_PRESS_BLD_ATR_LEFT_MEAN	MDC	1.1.5.150067	MDC_DIM_MMHG
+RAP_S_5	Specific Pressure Label - Right Atrial Blood Pressure Systolic	x1	mmhg	-100	150069	MDC_PRESS_BLD_ATR_RIGHT_SYS	MDC	1.1.5.150069	MDC_DIM_MMHG
+RAP_D_5	Specific Pressure Label - Right Atrial Blood Pressure Diastolic	x1	mmhg	-100	150070	MDC_PRESS_BLD_ATR_RIGHT_DIA	MDC	1.1.5.150070	MDC_DIM_MMHG
+RAP_M_5	Specific Pressure Label - Right Atrial Blood Pressure Mean	x1	mmhg	-100	150071	MDC_PRESS_BLD_ATR_RIGHT_MEAN	MDC	1.1.5.150071	MDC_DIM_MMHG
+ICP_S_5	Specific label - Intra Cranial Pressure Systolic	x1	mmhg	-100	153609	MDC_PRESS_INTRA_CRAN_SYS	MDC	1.1.5.153609	MDC_DIM_MMHG
+ICP_D_5	Specific label - Intra Cranial Pressure Diastolic	x1	mmhg	-100	153610	MDC_PRESS_INTRA_CRAN_DIA	MDC	1.1.5.153610	MDC_DIM_MMHG
+ICP_M_5	Specific label - Intra Cranial Pressure Mean	x1	mmhg	-100	153611	MDC_PRESS_INTRA_CRAN_MEAN	MDC	1.1.5.153611	MDC_DIM_MMHG
+ICP_CPP_5	Cpp = Art-M-ICP	x1	mmhg	-100	2443	COMEN_PRESS_CPP	99COMEN	1.1.5.2443	MDC_DIM_MMHG
+P1_S_5	non-specific label for Pressure 1 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.5.150017	MDC_DIM_MMHG
+P1_D_5	non-specific label for Pressure 1 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.5.150018	MDC_DIM_MMHG
+P1_M_5	non-specific label for Pressure 1 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.5.150019	MDC_DIM_MMHG
+P2_S_5	non-specific label for Pressure 2 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.5.150017	MDC_DIM_MMHG
+P2_D_5	non-specific label for Pressure 2 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.5.150018	MDC_DIM_MMHG
+P2_M_5	non-specific label for Pressure 2 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.5.150019	MDC_DIM_MMHG
+LV_S_5	Left Ventricular Systolic	x1	mmhg	-100	150101	MDC_PRESS_BLD_VENT_LEFT_SYS	MDC	1.1.5.150101	MDC_DIM_MMHG
+LV_D_5	Left Ventricular Diastolic	x1	mmhg	-100	150102	MDC_PRESS_BLD_VENT_LEFT_DIA	MDC	1.1.5.150102	MDC_DIM_MMHG
+LV_M_5	Left Ventricular Mean	x1	mmhg	-100	150103	MDC_PRESS_BLD_VENT_LEFT_MEAN	MDC	1.1.5.150103	MDC_DIM_MMHG
+AO_S_5	Aortic Pressure Systolic	x1	mmhg	-100	150029	MDC_PRESS_BLD_AORT_SYS	MDC	1.1.5.150029	MDC_DIM_MMHG
+AO_D_5	Aortic Pressure Diastolic	x1	mmhg	-100	150030	MDC_PRESS_BLD_AORT_DIA	MDC	1.1.5.150030	MDC_DIM_MMHG
+AO_M_5	Aortic Pressure Mean	x1	mmhg	-100	150031	MDC_PRESS_BLD_AORT_MEAN	MDC	1.1.5.150031	MDC_DIM_MMHG
+UAP_S_5	Umbilical Arterial Pressure Systolic	x1	mmhg	-100	150057	MDC_PRESS_BLD_ART_UMB_SYS	MDC	1.1.5.150057	MDC_DIM_MMHG
+UAP_D_5	Umbilical Arterial Pressure Diastolic 	x1	mmhg	-100	150058	MDC_PRESS_BLD_ART_UMB_DIA	MDC	1.1.5.150058	MDC_DIM_MMHG
+UAP_M_5	Umbilical Arterial Pressure  Mean	x1	mmhg	-100	150059	MDC_PRESS_BLD_ART_UMB_MEAN	MDC	1.1.5.150059	MDC_DIM_MMHG
+BAP_S_5	Brachial Arterial Pressure Systolic	x1	mmhg	-100	150037	MDC_PRESS_BLD_ART_ABP_SYS	MDC	1.1.5.150037	MDC_DIM_MMHG
+BAP_D_5	Brachial Arterial Pressure Diastolic 	x1	mmhg	-100	150038	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.5.150038	MDC_DIM_MMHG
+BAP_M_5	Brachial Arterial Pressure Mean	x1	mmhg	-100	150039	MDC_PRESS_BLD_ART_ABP_MEAN	MDC	1.1.5.150039	MDC_DIM_MMHG
+FAP_S_5	Femoral Arterial Pressure Systolic 	x1	mmhg	-100	150649	MDC_PRESS_BLD_ART_FEMORAL_SYS	MDC	1.1.5.150649	MDC_DIM_MMHG
+FAP_D_5	Femoral Arterial Pressure Diastolic 	x1	mmhg	-100	150650	MDC_PRESS_BLD_ART_FEMORAL_DIA	MDC	1.1.5.150650	MDC_DIM_MMHG
+FAP_M_5	Femoral Arterial Pressure Mean	x1	mmhg	-100	150651	MDC_PRESS_BLD_ART_FEMORAL_MEAN	MDC	1.1.5.150651	MDC_DIM_MMHG
+UVP_S_5	Umbilical Venous Pressure Systolic 	x1	mmhg	-100	150089	MDC_PRESS_BLD_VEN_UMB_SYS	MDC	1.1.5.150089	MDC_DIM_MMHG
+UVP_D_5	Umbilical Venous Pressure Diastolic 	x1	mmhg	-100	150090	MDC_PRESS_BLD_VEN_UMB_DIA	MDC	1.1.5.150090	MDC_DIM_MMHG
+UVP_M_5	Umbilical Venous Pressure Mean 	x1	mmhg	-100	150091	MDC_PRESS_BLD_VEN_UMB_MEAN	MDC	1.1.5.150091	MDC_DIM_MMHG
+IAP_S_5	Intra-abdominal Pressure Systolic 	x1	mmhg	-100	101	COMEN_PRESS_INTRA_ABDOM_SYS	99COMEN	1.1.5.101	MDC_DIM_MMHG
+IAP_D_5	Intra-abdominal Pressure Diastolic  	x1	mmhg	-100	102	COMEN_PRESS_INTRA_ABDOM_DIA	99COMEN	1.1.5.102	MDC_DIM_MMHG
+IAP_M_5	Intra-abdominal Pressure Mean 	x1	mmhg	-100	103	COMEN_PRESS_INTRA_ABDOM_MEAN	99COMEN	1.1.5.103	MDC_DIM_MMHG
+P3_S_5	non-specific label for Pressure 3 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.5.150017	MDC_DIM_MMHG
+P3_D_5	non-specific label for Pressure 3 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.5.150018	MDC_DIM_MMHG
+P3_M_5	non-specific label for Pressure 3 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.5.150019	MDC_DIM_MMHG
+P4_S_5	non-specific label for Pressure 4 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.5.150017	MDC_DIM_MMHG
+P4_D_5	non-specific label for Pressure 4 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.5.150018	MDC_DIM_MMHG
+P4_M_5	non-specific label for Pressure 4 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.5.150019	MDC_DIM_MMHG
+"IBP MOUDLE(MODULE 3,CHANNEL 2)"									
+ART_S_6	Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	150033	MDC_PRESS_BLD_ART_SYS	MDC	1.1.6.150033	MDC_DIM_MMHG
+ART_D_6	Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	150034	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.6.150034	MDC_DIM_MMHG
+ART_M_6	Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	150035	MDC_PRESS_BLD_ART_MEAN	MDC	1.1.6.150035	MDC_DIM_MMHG
+ART_EXT_S_6	Extremely Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	2440	COMEN_PRESS_BLD_ART_EXT_SYS	99COMEN	1.1.6.2440	MDC_DIM_MMHG
+ART_EXT_D_6	Extremely Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	2441	COMEN_PRESS_BLD_ART_EXT_DIA	99COMEN	1.1.6.2441	MDC_DIM_MMHG
+ART_EXT_M_6	Extremely Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	2442	COMEN_PRESS_BLD_ART_EXT_MEAN	99COMEN	1.1.6.2442	MDC_DIM_MMHG
+PA_S_6	Specific label - Pulmonary Artery Pressure Systolic	x1	mmhg	-100	150045	MDC_PRESS_BLD_ART_PULM_SYS	MDC	1.1.6.150045	MDC_DIM_MMHG
+PA_D_6	Specific label - Pulmonary Artery Pressure Diastolic	x1	mmhg	-100	150046	MDC_PRESS_BLD_ART_PULM_DIA	MDC	1.1.6.150046	MDC_DIM_MMHG
+PA_M_6	Specific label - Pulmonary Artery Pressure Mean	x1	mmhg	-100	150047	MDC_PRESS_BLD_ART_PULM_MEAN	MDC	1.1.6.150047	MDC_DIM_MMHG
+CVP_S_6	Specific pressure label - Central Venuous Pressure Systolic	x1	mmhg	-100	150085	MDC_PRESS_BLD_VEN_CENT_SYS	MDC	1.1.6.150085	MDC_DIM_MMHG
+CVP_D_6	Specific pressure label - Central Venuous Pressure Diastolic	x1	mmhg	-100	150086	MDC_PRESS_BLD_VEN_CENT_DIA	MDC	1.1.6.150086	MDC_DIM_MMHG
+CVP_M_6	Specific pressure label - Central Venuous Pressure Mean	x1	mmhg	-100	150087	MDC_PRESS_BLD_VEN_CENT_MEAN	MDC	1.1.6.150087	MDC_DIM_MMHG
+LAP_S_6	Specific label - Left Atrial Pressure Systolic	x1	mmhg	-100	150065	MDC_PRESS_BLD_ATR_LEFT_SYS	MDC	1.1.6.150065	MDC_DIM_MMHG
+LAP_D_6	Specific label - Left Atrial Pressure Diastolic	x1	mmhg	-100	150066	MDC_PRESS_BLD_ATR_LEFT_DIA	MDC	1.1.6.150066	MDC_DIM_MMHG
+LAP_M_6	Specific label - Left Atrial Pressure Mean	x1	mmhg	-100	150067	MDC_PRESS_BLD_ATR_LEFT_MEAN	MDC	1.1.6.150067	MDC_DIM_MMHG
+RAP_S_6	Specific Pressure Label - Right Atrial Blood Pressure Systolic	x1	mmhg	-100	150069	MDC_PRESS_BLD_ATR_RIGHT_SYS	MDC	1.1.6.150069	MDC_DIM_MMHG
+RAP_D_6	Specific Pressure Label - Right Atrial Blood Pressure Diastolic	x1	mmhg	-100	150070	MDC_PRESS_BLD_ATR_RIGHT_DIA	MDC	1.1.6.150070	MDC_DIM_MMHG
+RAP_M_6	Specific Pressure Label - Right Atrial Blood Pressure Mean	x1	mmhg	-100	150071	MDC_PRESS_BLD_ATR_RIGHT_MEAN	MDC	1.1.6.150071	MDC_DIM_MMHG
+ICP_S_6	Specific label - Intra Cranial Pressure Systolic	x1	mmhg	-100	153609	MDC_PRESS_INTRA_CRAN_SYS	MDC	1.1.6.153609	MDC_DIM_MMHG
+ICP_D_6	Specific label - Intra Cranial Pressure Diastolic	x1	mmhg	-100	153610	MDC_PRESS_INTRA_CRAN_DIA	MDC	1.1.6.153610	MDC_DIM_MMHG
+ICP_M_6	Specific label - Intra Cranial Pressure Mean	x1	mmhg	-100	153611	MDC_PRESS_INTRA_CRAN_MEAN	MDC	1.1.6.153611	MDC_DIM_MMHG
+ICP_CPP_6	Cpp = Art-M-ICP	x1	mmhg	-100	2361	COMEN_PRESS_CPP	99COMEN	1.1.6.2361	MDC_DIM_MMHG
+P1_S_6	non-specific label for Pressure 1 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.6.150017	MDC_DIM_MMHG
+P1_D_6	non-specific label for Pressure 1 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.6.150018	MDC_DIM_MMHG
+P1_M_6	non-specific label for Pressure 1 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.6.150019	MDC_DIM_MMHG
+P2_S_6	non-specific label for Pressure 2 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.6.150017	MDC_DIM_MMHG
+P2_D_6	non-specific label for Pressure 2 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.6.150018	MDC_DIM_MMHG
+P2_M_6	non-specific label for Pressure 2 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.6.150019	MDC_DIM_MMHG
+LV_S_6	Left Ventricular Systolic	x1	mmhg	-100	150101	MDC_PRESS_BLD_VENT_LEFT_SYS	MDC	1.1.6.150101	MDC_DIM_MMHG
+LV_D_6	Left Ventricular Diastolic	x1	mmhg	-100	150102	MDC_PRESS_BLD_VENT_LEFT_DIA	MDC	1.1.6.150102	MDC_DIM_MMHG
+LV_M_6	Left Ventricular Mean	x1	mmhg	-100	150103	MDC_PRESS_BLD_VENT_LEFT_MEAN	MDC	1.1.6.150103	MDC_DIM_MMHG
+AO_S_6	Aortic Pressure Systolic	x1	mmhg	-100	150029	MDC_PRESS_BLD_AORT_SYS	MDC	1.1.6.150029	MDC_DIM_MMHG
+AO_D_6	Aortic Pressure Diastolic	x1	mmhg	-100	150030	MDC_PRESS_BLD_AORT_DIA	MDC	1.1.6.150030	MDC_DIM_MMHG
+AO_M_6	Aortic Pressure Mean	x1	mmhg	-100	150031	MDC_PRESS_BLD_AORT_MEAN	MDC	1.1.6.150031	MDC_DIM_MMHG
+UAP_S_6	Umbilical Arterial Pressure Systolic	x1	mmhg	-100	150057	MDC_PRESS_BLD_ART_UMB_SYS	MDC	1.1.6.150057	MDC_DIM_MMHG
+UAP_D_6	Umbilical Arterial Pressure Diastolic 	x1	mmhg	-100	150058	MDC_PRESS_BLD_ART_UMB_DIA	MDC	1.1.6.150058	MDC_DIM_MMHG
+UAP_M_6	Umbilical Arterial Pressure  Mean	x1	mmhg	-100	150059	MDC_PRESS_BLD_ART_UMB_MEAN	MDC	1.1.6.150059	MDC_DIM_MMHG
+BAP_S_6	Brachial Arterial Pressure Systolic	x1	mmhg	-100	150037	MDC_PRESS_BLD_ART_ABP_SYS	MDC	1.1.6.150037	MDC_DIM_MMHG
+BAP_D_6	Brachial Arterial Pressure Diastolic 	x1	mmhg	-100	150038	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.6.150038	MDC_DIM_MMHG
+BAP_M_6	Brachial Arterial Pressure Mean	x1	mmhg	-100	150039	MDC_PRESS_BLD_ART_ABP_MEAN	MDC	1.1.6.150039	MDC_DIM_MMHG
+FAP_S_6	Femoral Arterial Pressure Systolic 	x1	mmhg	-100	150649	MDC_PRESS_BLD_ART_FEMORAL_SYS	MDC	1.1.6.150649	MDC_DIM_MMHG
+FAP_D_6	Femoral Arterial Pressure Diastolic 	x1	mmhg	-100	150650	MDC_PRESS_BLD_ART_FEMORAL_DIA	MDC	1.1.6.150650	MDC_DIM_MMHG
+FAP_M_6	Femoral Arterial Pressure Mean	x1	mmhg	-100	150651	MDC_PRESS_BLD_ART_FEMORAL_MEAN	MDC	1.1.6.150651	MDC_DIM_MMHG
+UVP_S_6	Umbilical Venous Pressure Systolic 	x1	mmhg	-100	150089	MDC_PRESS_BLD_VEN_UMB_SYS	MDC	1.1.6.150089	MDC_DIM_MMHG
+UVP_D_6	Umbilical Venous Pressure Diastolic 	x1	mmhg	-100	150090	MDC_PRESS_BLD_VEN_UMB_DIA	MDC	1.1.6.150090	MDC_DIM_MMHG
+UVP_M_6	Umbilical Venous Pressure Mean 	x1	mmhg	-100	150091	MDC_PRESS_BLD_VEN_UMB_MEAN	MDC	1.1.6.150091	MDC_DIM_MMHG
+IAP_S_6	Intra-abdominal Pressure Systolic 	x1	mmhg	-100	101	COMEN_PRESS_INTRA_ABDOM_SYS	99COMEN	1.1.6.101	MDC_DIM_MMHG
+IAP_D_6	Intra-abdominal Pressure Diastolic  	x1	mmhg	-100	102	COMEN_PRESS_INTRA_ABDOM_DIA	99COMEN	1.1.6.102	MDC_DIM_MMHG
+IAP_M_6	Intra-abdominal Pressure Mean 	x1	mmhg	-100	103	COMEN_PRESS_INTRA_ABDOM_MEAN	99COMEN	1.1.6.103	MDC_DIM_MMHG
+P3_S_6	non-specific label for Pressure 3 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.6.150017	MDC_DIM_MMHG
+P3_D_6	non-specific label for Pressure 3 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.6.150018	MDC_DIM_MMHG
+P3_M_6	non-specific label for Pressure 3 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.6.150019	MDC_DIM_MMHG
+P4_S_6	non-specific label for Pressure 4 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.6.150017	MDC_DIM_MMHG
+P4_D_6	non-specific label for Pressure 4 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.6.150018	MDC_DIM_MMHG
+P4_M_6	non-specific label for Pressure 4 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.6.150019	MDC_DIM_MMHG
+"IBP MOUDLE(MODULE 4,CHANNEL 1)"									
+ART_S_7	Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	150033	MDC_PRESS_BLD_ART_SYS	MDC	1.1.7.150033	MDC_DIM_MMHG
+ART_D_7	Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	150034	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.7.150034	MDC_DIM_MMHG
+ART_M_7	Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	150035	MDC_PRESS_BLD_ART_MEAN	MDC	1.1.7.150035	MDC_DIM_MMHG
+ART_EXT_S_7	Extremely Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	2440	COMEN_PRESS_BLD_ART_EXT_SYS	99COMEN	1.1.7.2440	MDC_DIM_MMHG
+ART_EXT_D_7	Extremely Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	2441	COMEN_PRESS_BLD_ART_EXT_DIA	99COMEN	1.1.7.2441	MDC_DIM_MMHG
+ART_EXT_M_7	Extremely Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	2442	COMEN_PRESS_BLD_ART_EXT_MEAN	99COMEN	1.1.7.2442	MDC_DIM_MMHG
+PA_S_7	Specific label - Pulmonary Artery Pressure Systolic	x1	mmhg	-100	150045	MDC_PRESS_BLD_ART_PULM_SYS	MDC	1.1.7.150045	MDC_DIM_MMHG
+PA_D_7	Specific label - Pulmonary Artery Pressure Diastolic	x1	mmhg	-100	150046	MDC_PRESS_BLD_ART_PULM_DIA	MDC	1.1.7.150046	MDC_DIM_MMHG
+PA_M_7	Specific label - Pulmonary Artery Pressure Mean	x1	mmhg	-100	150047	MDC_PRESS_BLD_ART_PULM_MEAN	MDC	1.1.7.150047	MDC_DIM_MMHG
+CVP_S_7	Specific pressure label - Central Venuous Pressure Systolic	x1	mmhg	-100	150085	MDC_PRESS_BLD_VEN_CENT_SYS	MDC	1.1.7.150085	MDC_DIM_MMHG
+CVP_D_7	Specific pressure label - Central Venuous Pressure Diastolic	x1	mmhg	-100	150086	MDC_PRESS_BLD_VEN_CENT_DIA	MDC	1.1.7.150086	MDC_DIM_MMHG
+CVP_M_7	Specific pressure label - Central Venuous Pressure Mean	x1	mmhg	-100	150087	MDC_PRESS_BLD_VEN_CENT_MEAN	MDC	1.1.7.150087	MDC_DIM_MMHG
+LAP_S_7	Specific label - Left Atrial Pressure Systolic	x1	mmhg	-100	150065	MDC_PRESS_BLD_ATR_LEFT_SYS	MDC	1.1.7.150065	MDC_DIM_MMHG
+LAP_D_7	Specific label - Left Atrial Pressure Diastolic	x1	mmhg	-100	150066	MDC_PRESS_BLD_ATR_LEFT_DIA	MDC	1.1.7.150066	MDC_DIM_MMHG
+LAP_M_7	Specific label - Left Atrial Pressure Mean	x1	mmhg	-100	150067	MDC_PRESS_BLD_ATR_LEFT_MEAN	MDC	1.1.7.150067	MDC_DIM_MMHG
+RAP_S_7	Specific Pressure Label - Right Atrial Blood Pressure Systolic	x1	mmhg	-100	150069	MDC_PRESS_BLD_ATR_RIGHT_SYS	MDC	1.1.7.150069	MDC_DIM_MMHG
+RAP_D_7	Specific Pressure Label - Right Atrial Blood Pressure Diastolic	x1	mmhg	-100	150070	MDC_PRESS_BLD_ATR_RIGHT_DIA	MDC	1.1.7.150070	MDC_DIM_MMHG
+RAP_M_7	Specific Pressure Label - Right Atrial Blood Pressure Mean	x1	mmhg	-100	150071	MDC_PRESS_BLD_ATR_RIGHT_MEAN	MDC	1.1.7.150071	MDC_DIM_MMHG
+ICP_S_7	Specific label - Intra Cranial Pressure Systolic	x1	mmhg	-100	153609	MDC_PRESS_INTRA_CRAN_SYS	MDC	1.1.7.153609	MDC_DIM_MMHG
+ICP_D_7	Specific label - Intra Cranial Pressure Diastolic	x1	mmhg	-100	153610	MDC_PRESS_INTRA_CRAN_DIA	MDC	1.1.7.153610	MDC_DIM_MMHG
+ICP_M_7	Specific label - Intra Cranial Pressure Mean	x1	mmhg	-100	153611	MDC_PRESS_INTRA_CRAN_MEAN	MDC	1.1.7.153611	MDC_DIM_MMHG
+ICP_CPP_7	Cpp = Art-M-ICP	x1	mmhg	-100	2443	COMEN_PRESS_CPP	99COMEN	1.1.7.2443	MDC_DIM_MMHG
+P1_S_7	non-specific label for Pressure 1 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.7.150017	MDC_DIM_MMHG
+P1_D_7	non-specific label for Pressure 1 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.7.150018	MDC_DIM_MMHG
+P1_M_7	non-specific label for Pressure 1 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.7.150019	MDC_DIM_MMHG
+P2_S_7	non-specific label for Pressure 2 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.7.150017	MDC_DIM_MMHG
+P2_D_7	non-specific label for Pressure 2 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.7.150018	MDC_DIM_MMHG
+P2_M_7	non-specific label for Pressure 2 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.7.150019	MDC_DIM_MMHG
+LV_S_7	Left Ventricular Systolic	x1	mmhg	-100	150101	MDC_PRESS_BLD_VENT_LEFT_SYS	MDC	1.1.7.150101	MDC_DIM_MMHG
+LV_D_7	Left Ventricular Diastolic	x1	mmhg	-100	150102	MDC_PRESS_BLD_VENT_LEFT_DIA	MDC	1.1.7.150102	MDC_DIM_MMHG
+LV_M_7	Left Ventricular Mean	x1	mmhg	-100	150103	MDC_PRESS_BLD_VENT_LEFT_MEAN	MDC	1.1.7.150103	MDC_DIM_MMHG
+AO_S_7	Aortic Pressure Systolic	x1	mmhg	-100	150029	MDC_PRESS_BLD_AORT_SYS	MDC	1.1.7.150029	MDC_DIM_MMHG
+AO_D_7	Aortic Pressure Diastolic	x1	mmhg	-100	150030	MDC_PRESS_BLD_AORT_DIA	MDC	1.1.7.150030	MDC_DIM_MMHG
+AO_M_7	Aortic Pressure Mean	x1	mmhg	-100	150031	MDC_PRESS_BLD_AORT_MEAN	MDC	1.1.7.150031	MDC_DIM_MMHG
+UAP_S_7	Umbilical Arterial Pressure Systolic	x1	mmhg	-100	150057	MDC_PRESS_BLD_ART_UMB_SYS	MDC	1.1.7.150057	MDC_DIM_MMHG
+UAP_D_7	Umbilical Arterial Pressure Diastolic 	x1	mmhg	-100	150058	MDC_PRESS_BLD_ART_UMB_DIA	MDC	1.1.7.150058	MDC_DIM_MMHG
+UAP_M_7	Umbilical Arterial Pressure  Mean	x1	mmhg	-100	150059	MDC_PRESS_BLD_ART_UMB_MEAN	MDC	1.1.7.150059	MDC_DIM_MMHG
+BAP_S_7	Brachial Arterial Pressure Systolic	x1	mmhg	-100	150037	MDC_PRESS_BLD_ART_ABP_SYS	MDC	1.1.7.150037	MDC_DIM_MMHG
+BAP_D_7	Brachial Arterial Pressure Diastolic 	x1	mmhg	-100	150038	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.7.150038	MDC_DIM_MMHG
+BAP_M_7	Brachial Arterial Pressure Mean	x1	mmhg	-100	150039	MDC_PRESS_BLD_ART_ABP_MEAN	MDC	1.1.7.150039	MDC_DIM_MMHG
+FAP_S_7	Femoral Arterial Pressure Systolic 	x1	mmhg	-100	150649	MDC_PRESS_BLD_ART_FEMORAL_SYS	MDC	1.1.7.150649	MDC_DIM_MMHG
+FAP_D_7	Femoral Arterial Pressure Diastolic 	x1	mmhg	-100	150650	MDC_PRESS_BLD_ART_FEMORAL_DIA	MDC	1.1.7.150650	MDC_DIM_MMHG
+FAP_M_7	Femoral Arterial Pressure Mean	x1	mmhg	-100	150651	MDC_PRESS_BLD_ART_FEMORAL_MEAN	MDC	1.1.7.150651	MDC_DIM_MMHG
+UVP_S_7	Umbilical Venous Pressure Systolic 	x1	mmhg	-100	150089	MDC_PRESS_BLD_VEN_UMB_SYS	MDC	1.1.7.150089	MDC_DIM_MMHG
+UVP_D_7	Umbilical Venous Pressure Diastolic 	x1	mmhg	-100	150090	MDC_PRESS_BLD_VEN_UMB_DIA	MDC	1.1.7.150090	MDC_DIM_MMHG
+UVP_M_7	Umbilical Venous Pressure Mean 	x1	mmhg	-100	150091	MDC_PRESS_BLD_VEN_UMB_MEAN	MDC	1.1.7.150091	MDC_DIM_MMHG
+IAP_S_7	Intra-abdominal Pressure Systolic 	x1	mmhg	-100	101	COMEN_PRESS_INTRA_ABDOM_SYS	99COMEN	1.1.7.101	MDC_DIM_MMHG
+IAP_D_7	Intra-abdominal Pressure Diastolic  	x1	mmhg	-100	102	COMEN_PRESS_INTRA_ABDOM_DIA	99COMEN	1.1.7.102	MDC_DIM_MMHG
+IAP_M_7	Intra-abdominal Pressure Mean 	x1	mmhg	-100	103	COMEN_PRESS_INTRA_ABDOM_MEAN	99COMEN	1.1.7.103	MDC_DIM_MMHG
+P3_S_7	non-specific label for Pressure 3 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.7.150017	MDC_DIM_MMHG
+P3_D_7	non-specific label for Pressure 3 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.7.150018	MDC_DIM_MMHG
+P3_M_7	non-specific label for Pressure 3 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.7.150019	MDC_DIM_MMHG
+P4_S_7	non-specific label for Pressure 4 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.7.150017	MDC_DIM_MMHG
+P4_D_7	non-specific label for Pressure 4 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.7.150018	MDC_DIM_MMHG
+P4_M_7	non-specific label for Pressure 4 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.7.150019	MDC_DIM_MMHG
+"IBP MOUDLE(MODULE 4,CHANNEL 2)"									
+ART_S_8	Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	150033	MDC_PRESS_BLD_ART_SYS	MDC	1.1.8.150033	MDC_DIM_MMHG
+ART_D_8	Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	150034	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.8.150034	MDC_DIM_MMHG
+ART_M_8	Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	150035	MDC_PRESS_BLD_ART_MEAN	MDC	1.1.8.150035	MDC_DIM_MMHG
+ART_EXT_S_8	Extremely Specific Pressure Label - Arterial Blood Pressure Systolic	x1	mmhg	-100	2440	COMEN_PRESS_BLD_ART_EXT_SYS	99COMEN	1.1.8.2440	MDC_DIM_MMHG
+ART_EXT_D_8	Extremely Specific Pressure Label - Arterial Blood Pressure Diastolic	x1	mmhg	-100	2441	COMEN_PRESS_BLD_ART_EXT_DIA	99COMEN	1.1.8.2441	MDC_DIM_MMHG
+ART_EXT_M_8	Extremely Specific Pressure Label - Arterial Blood Pressure Mean	x1	mmhg	-100	2442	COMEN_PRESS_BLD_ART_EXT_MEAN	99COMEN	1.1.8.2442	MDC_DIM_MMHG
+PA_S_8	Specific label - Pulmonary Artery Pressure Systolic	x1	mmhg	-100	150045	MDC_PRESS_BLD_ART_PULM_SYS	MDC	1.1.8.150045	MDC_DIM_MMHG
+PA_D_8	Specific label - Pulmonary Artery Pressure Diastolic	x1	mmhg	-100	150046	MDC_PRESS_BLD_ART_PULM_DIA	MDC	1.1.8.150046	MDC_DIM_MMHG
+PA_M_8	Specific label - Pulmonary Artery Pressure Mean	x1	mmhg	-100	150047	MDC_PRESS_BLD_ART_PULM_MEAN	MDC	1.1.8.150047	MDC_DIM_MMHG
+CVP_S_8	Specific pressure label - Central Venuous Pressure Systolic	x1	mmhg	-100	150085	MDC_PRESS_BLD_VEN_CENT_SYS	MDC	1.1.8.150085	MDC_DIM_MMHG
+CVP_D_8	Specific pressure label - Central Venuous Pressure Diastolic	x1	mmhg	-100	150086	MDC_PRESS_BLD_VEN_CENT_DIA	MDC	1.1.8.150086	MDC_DIM_MMHG
+CVP_M_8	Specific pressure label - Central Venuous Pressure Mean	x1	mmhg	-100	150087	MDC_PRESS_BLD_VEN_CENT_MEAN	MDC	1.1.8.150087	MDC_DIM_MMHG
+LAP_S_8	Specific label - Left Atrial Pressure Systolic	x1	mmhg	-100	150065	MDC_PRESS_BLD_ATR_LEFT_SYS	MDC	1.1.8.150065	MDC_DIM_MMHG
+LAP_D_8	Specific label - Left Atrial Pressure Diastolic	x1	mmhg	-100	150066	MDC_PRESS_BLD_ATR_LEFT_DIA	MDC	1.1.8.150066	MDC_DIM_MMHG
+LAP_M_8	Specific label - Left Atrial Pressure Mean	x1	mmhg	-100	150067	MDC_PRESS_BLD_ATR_LEFT_MEAN	MDC	1.1.8.150067	MDC_DIM_MMHG
+RAP_S_8	Specific Pressure Label - Right Atrial Blood Pressure Systolic	x1	mmhg	-100	150069	MDC_PRESS_BLD_ATR_RIGHT_SYS	MDC	1.1.8.150069	MDC_DIM_MMHG
+RAP_D_8	Specific Pressure Label - Right Atrial Blood Pressure Diastolic	x1	mmhg	-100	150070	MDC_PRESS_BLD_ATR_RIGHT_DIA	MDC	1.1.8.150070	MDC_DIM_MMHG
+RAP_M_8	Specific Pressure Label - Right Atrial Blood Pressure Mean	x1	mmhg	-100	150071	MDC_PRESS_BLD_ATR_RIGHT_MEAN	MDC	1.1.8.150071	MDC_DIM_MMHG
+ICP_S_8	Specific label - Intra Cranial Pressure Systolic	x1	mmhg	-100	153609	MDC_PRESS_INTRA_CRAN_SYS	MDC	1.1.8.153609	MDC_DIM_MMHG
+ICP_D_8	Specific label - Intra Cranial Pressure Diastolic	x1	mmhg	-100	153610	MDC_PRESS_INTRA_CRAN_DIA	MDC	1.1.8.153610	MDC_DIM_MMHG
+ICP_M_8	Specific label - Intra Cranial Pressure Mean	x1	mmhg	-100	153611	MDC_PRESS_INTRA_CRAN_MEAN	MDC	1.1.8.153611	MDC_DIM_MMHG
+ICP_CPP_8	Cpp = Art-M-ICP	x1	mmhg	-100	2443	COMEN_PRESS_CPP	99COMEN	1.1.8.2443	MDC_DIM_MMHG
+P1_S_8	non-specific label for Pressure 1 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.8.150017	MDC_DIM_MMHG
+P1_D_8	non-specific label for Pressure 1 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.8.150018	MDC_DIM_MMHG
+P1_M_8	non-specific label for Pressure 1 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.8.150019	MDC_DIM_MMHG
+P2_S_8	non-specific label for Pressure 2 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.8.150017	MDC_DIM_MMHG
+P2_D_8	non-specific label for Pressure 2 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.8.150018	MDC_DIM_MMHG
+P2_M_8	non-specific label for Pressure 2 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.8.150019	MDC_DIM_MMHG
+LV_S_8	Left Ventricular Systolic	x1	mmhg	-100	150101	MDC_PRESS_BLD_VENT_LEFT_SYS	MDC	1.1.8.150101	MDC_DIM_MMHG
+LV_D_8	Left Ventricular Diastolic	x1	mmhg	-100	150102	MDC_PRESS_BLD_VENT_LEFT_DIA	MDC	1.1.8.150102	MDC_DIM_MMHG
+LV_M_8	Left Ventricular Mean	x1	mmhg	-100	150103	MDC_PRESS_BLD_VENT_LEFT_MEAN	MDC	1.1.8.150103	MDC_DIM_MMHG
+AO_S_8	Aortic Pressure Systolic	x1	mmhg	-100	150029	MDC_PRESS_BLD_AORT_SYS	MDC	1.1.8.150029	MDC_DIM_MMHG
+AO_D_8	Aortic Pressure Diastolic	x1	mmhg	-100	150030	MDC_PRESS_BLD_AORT_DIA	MDC	1.1.8.150030	MDC_DIM_MMHG
+AO_M_7	Aortic Pressure Mean	x1	mmhg	-100	150031	MDC_PRESS_BLD_AORT_MEAN	MDC	1.1.8.150031	MDC_DIM_MMHG
+UAP_S_8	Umbilical Arterial Pressure Systolic	x1	mmhg	-100	150057	MDC_PRESS_BLD_ART_UMB_SYS	MDC	1.1.8.150057	MDC_DIM_MMHG
+UAP_D_8	Umbilical Arterial Pressure Diastolic 	x1	mmhg	-100	150058	MDC_PRESS_BLD_ART_UMB_DIA	MDC	1.1.8.150058	MDC_DIM_MMHG
+UAP_M_8	Umbilical Arterial Pressure  Mean	x1	mmhg	-100	150059	MDC_PRESS_BLD_ART_UMB_MEAN	MDC	1.1.8.150059	MDC_DIM_MMHG
+BAP_S_8	Brachial Arterial Pressure Systolic	x1	mmhg	-100	150037	MDC_PRESS_BLD_ART_ABP_SYS	MDC	1.1.8.150037	MDC_DIM_MMHG
+BAP_D_8	Brachial Arterial Pressure Diastolic 	x1	mmhg	-100	150038	MDC_PRESS_BLD_ART_ABP_DIA	MDC	1.1.8.150038	MDC_DIM_MMHG
+BAP_M_8	Brachial Arterial Pressure Mean	x1	mmhg	-100	150039	MDC_PRESS_BLD_ART_ABP_MEAN	MDC	1.1.8.150039	MDC_DIM_MMHG
+FAP_S_8	Femoral Arterial Pressure Systolic 	x1	mmhg	-100	150649	MDC_PRESS_BLD_ART_FEMORAL_SYS	MDC	1.1.8.150649	MDC_DIM_MMHG
+FAP_D_8	Femoral Arterial Pressure Diastolic 	x1	mmhg	-100	150650	MDC_PRESS_BLD_ART_FEMORAL_DIA	MDC	1.1.8.150650	MDC_DIM_MMHG
+FAP_M_8	Femoral Arterial Pressure Mean	x1	mmhg	-100	150651	MDC_PRESS_BLD_ART_FEMORAL_MEAN	MDC	1.1.8.150651	MDC_DIM_MMHG
+UVP_S_8	Umbilical Venous Pressure Systolic 	x1	mmhg	-100	150089	MDC_PRESS_BLD_VEN_UMB_SYS	MDC	1.1.8.150089	MDC_DIM_MMHG
+UVP_D_8	Umbilical Venous Pressure Diastolic 	x1	mmhg	-100	150090	MDC_PRESS_BLD_VEN_UMB_DIA	MDC	1.1.8.150090	MDC_DIM_MMHG
+UVP_M_8	Umbilical Venous Pressure Mean 	x1	mmhg	-100	150091	MDC_PRESS_BLD_VEN_UMB_MEAN	MDC	1.1.8.150091	MDC_DIM_MMHG
+IAP_S_8	Intra-abdominal Pressure Systolic 	x1	mmhg	-100	101	COMEN_PRESS_INTRA_ABDOM_SYS	99COMEN	1.1.8.101	MDC_DIM_MMHG
+IAP_D_8	Intra-abdominal Pressure Diastolic  	x1	mmhg	-100	102	COMEN_PRESS_INTRA_ABDOM_DIA	99COMEN	1.1.8.102	MDC_DIM_MMHG
+IAP_M_8	Intra-abdominal Pressure Mean 	x1	mmhg	-100	103	COMEN_PRESS_INTRA_ABDOM_MEAN	99COMEN	1.1.8.103	MDC_DIM_MMHG
+P3_S_8	non-specific label for Pressure 3 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.8.150017	MDC_DIM_MMHG
+P3_D_8	non-specific label for Pressure 3 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.8.150018	MDC_DIM_MMHG
+P3_M_8	non-specific label for Pressure 3 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.8.150019	MDC_DIM_MMHG
+P4_S_8	non-specific label for Pressure 4 Systolic	x1	mmhg	-100	150017	MDC_PRESS_BLD_SYS	MDC	1.1.8.150017	MDC_DIM_MMHG
+P4_D_8	non-specific label for Pressure 4 Diastolic	x1	mmhg	-100	150018	MDC_PRESS_BLD_DIA	MDC	1.1.8.150018	MDC_DIM_MMHG
+P4_M_8	non-specific label for Pressure 4 Mean	x1	mmhg	-100	150019	MDC_PRESS_BLD_MEAN	MDC	1.1.8.150019	MDC_DIM_MMHG
+SPO2 MOUDLE									
+SPO2	Percent Oxyhemoglobin Saturation - Arterial	x1	%	-100	150456	MDC_PULS_OXIM_SAT_O2	MDC	1.3.1.150456	MDC_DIM_PERCENT 
+SPO2_PI	SpO2  Perfusion Index	x1	dim	-100	150488	MDC_BLD_PERF_INDEX	MDC	1.3.1.150488	MDC_DIM_DIMLESS 
+SPO2_PR	Pusle Rate	x1	bpm	-100	149522	MDC_PULS_RATE	MDC	1.0.0.149522	MDC_DIM_BEAT_PER_MIN
+SPO2_CO	SpO2 SPCO	x1	%	-100	160284	MDC_PULS_OXIM_HB_CO_ART	MDC	1.3.1.160284	MDC_DIM_PERCENT 
+SPO2_MET	SpO2 SPMET	x1	%	-100	160288	MDC_PULS_OXIM_HB_MET_ART	MDC	1.3.1.160288	MDC_DIM_PERCENT 
+SPO2_HB	SpO2 SPHB	x1	g/dL	-100	160292	MDC_PULS_OXIM_HB_TOTAL_ART	MDC	1.3.1.160292	MDC_DIM_G_PER_DL
+SPO2_VHB	SpO2 SPVHB	x1	g/dL	-100	160292	MDC_PULS_OXIM_HB_TOTAL_ART	MDC	1.3.1.160292	MDC_DIM_G_PER_DL
+SPO2_OC	SpO2 SPOC	x1	mL/dL	-100	160280	MDC_PULS_OXIM_CONC_HB_O2_ART_CALC	MDC	1.3.1.160280	COMEN_DIM_MILLI_L_PER_DECI_L
+SPO2_PVI	SpO2  PVINDEX	x1	dim	-100	2420	COMEN_PULS_OXIM_PVINDEX	99COMEN	1.3.1.2420	MDC_DIM_DIMLESS 
+SPO2_DIFF	SpO2  Diff	x1	%	-100	150468	MDC_PULS_OXIM_SAT_O2_DIFF	MDC	1.3.1.150468	MDC_DIM_PERCENT 
+SPO2B MOUDLE									
+SPO2B	Percent Oxyhemoglobin Saturation - Arterial	x1	%	-100	150456	MDC_PULS_OXIM_SAT_O2	MDC	1.3.2.150456	MDC_DIM_PERCENT 
+SPO2B_PI	SpO2  Perfusion Index	x1	dim	-100	150488	MDC_BLD_PERF_INDEX	MDC	1.3.2.150488	MDC_DIM_DIMLESS 
+SPO2B_PR	Pusle Rate	x1	bpm	-100	149522	MDC_PULS_RATE	MDC	1.0.1.149522	MDC_DIM_BEAT_PER_MIN
+SPO2B_CO	SpO2 SPCO	x1	%	-100	160284	MDC_PULS_OXIM_HB_CO_ART	MDC	1.3.2.160284	MDC_DIM_PERCENT 
+SPO2B_MET	SpO2 SPMET	x1	%	-100	160288	MDC_PULS_OXIM_HB_MET_ART	MDC	1.3.2.160288	MDC_DIM_PERCENT 
+SPO2B_HB	SpO2 SPHB	x1	g/dL	-100	160292	MDC_PULS_OXIM_HB_TOTAL_ART	MDC	1.3.2.160292	MDC_DIM_G_PER_DL
+SPO2B_VHB	SpO2 SPVHB	x1	g/dL	-100	160292	MDC_PULS_OXIM_HB_TOTAL_ART	MDC	1.3.2.160292	MDC_DIM_G_PER_DL
+SPO2B_OC	SpO2 SPOC	x1	mL/dL	-100	160280	MDC_PULS_OXIM_CONC_HB_O2_ART_CALC	MDC	1.3.2.160280	COMEN_DIM_MILLI_L_PER_DECI_L
+SPO2B_PVI	SpO2  PVINDEX	x1	dim	-100	2420	COMEN_PULS_OXIM_PVINDEX	99COMEN	1.3.2.2420	MDC_DIM_DIMLESS 
+SPO2B_DIFF	SpO2  Diff	x1	%	-100	150468	MDC_PULS_OXIM_SAT_O2_DIFF	MDC	1.3.2.150468	MDC_DIM_PERCENT 
+NIBP MOUDLE									
+SYS	Non-invasive Blood Pressure Systolic	x1	mmhg	-100	150301	MDC_PRESS_CUFF_SYS	MDC	1.1.9.150301	MDC_DIM_MMHG
+MEAN	Non-invasive Blood Pressure Diastolic	x1	mmhg	-100	150303	MDC_PRESS_CUFF_MEAN	MDC	1.1.9.150303	MDC_DIM_MMHG
+DIA	Non-invasive Blood Pressure Mean	x1	mmhg	-100	150302	MDC_PRESS_CUFF_DIA	MDC	1.1.9.150302	MDC_DIM_MMHG
+EXT-SYS	Extremely Non-invasive Blood Pressure Systolic	x1	mmhg	-100	2450	COMEN_PRESS_CUFF_EXT_SYS	99COMEN	1.1.9.2450	MDC_DIM_MMHG
+EXT-MEAN	Extremely Non-invasive Blood Pressure Diastolic  	x1	mmhg	-100	2452	COMEN_PRESS_CUFF_EXT_DIA	99COMEN	1.1.9.2452	MDC_DIM_MMHG
+EXT-DIA	Extremely Non-invasive Blood Pressure Mean	x1	mmhg	-100	2451	COMEN_PRESS_CUFF_EXT_MEAN	99COMEN	1.1.9.2451	MDC_DIM_MMHG
+PR	Non-invasive Blood Pressure Pusle Rate	x1	bpm	-100	149546	MDC_PULS_RATE_NON_INV	MDC	1.1.9.149546	MDC_DIM_BEAT_PER_MIN
+TEMP MOUDLE									
+T1	Non-specific temperature 1	x10	℃	-1000	150344	MDC_TEMP	MDC	1.2.1.150344	MDC_DIM_DEGC
+T2	Non-specific temperature 2	x10	℃	-1000	150344	MDC_TEMP	MDC	1.2.2.150344	MDC_DIM_DEGC
+TD	Delta Temperature between non-specific	x10	℃	-1000	188440	MDC_TEMP_DIFF	MDC	1.2.4.188440	MDC_DIM_DEGC
+									
+CO MOUDLE									
+CO	Cardiac output	x10	L/min	-10000	150276	MDC_OUTPUT_CARD	MDC	1.6.1.150276	MDC_DIM_L_PER_MIN 
+CI	Cardiac Index	x10	L/min/m²	-10000	149772	MDC_OUTPUT_CARD_INDEX	MDC	1.6.1.149772	MDC_DIM_L_PER_MIN_PER_M_SQ
+BT	Blood temperature - delivered by C.O.	x10	℃	-10000	188436	MDC_TEMP_BLD	MDC	1.6.1.188436	MDC_DIM_DEGC
+IT	Injection temperature - delivered by C.O.	x10	℃	-10000	150376	MDC_TEMP_INJ	MDC	1.6.1.150376	MDC_DIM_DEGC
+ICG MOUDLE									
+CO_ICG	Cardiac output - delivered by ICG	x10	L/min	-100	150276	MDC_OUTPUT_CARD	MDC	1.6.2.150276	MDC_DIM_L_PER_MIN 
+CI_ICG	Cardiac Index - delivered by ICG	x10	L/min/m²	-100	149772	MDC_OUTPUT_CARD_INDEX	MDC	1.6.2.149772	MDC_DIM_L_PER_MIN_PER_M_SQ
+SVR_ICG	systemic vascular resistance	x1	DS/cm5	-100	150312	MDC_RES_VASC_SYS	MDC	1.6.3.150312	MDC_DIM_DYNE_SEC_PER_CM_5 MDC_DIM_MMHG_SEC_PER_ML MDC_DIM_MMHG_MIN_PER_L
+SV_ICG	Stroke Volume	x10	ml	-100	150404	MDC_VOL_BLD_STROKE	MDC	1.6.3.150404	MDC_DIM_MILLI_L
+TFC_ICG	Thoracic Fluid Index	x10	/kΩ	-100	150620	MDC_THORACIC_FLUID_CONTENT	MDC	1.6.3.150620	MDC_DIM_PER_KILO_OHM
+HR_ICG	Heart Rate	x1	bpm	-100	147842	MDC_ECG_CARD_BEAT_RATE	MDC	1.6.3.147842	MDC_DIM_BEAT_PER_MIN
+SI_ICG	Stroke Volume Index	x1	mL/m²	-100	150636	MDC_VOL_BLD_STROKE_INDEX	MDC	1.6.3.150636	MDC_DIM_MILLI_L_PER_M_SQ
+SVRI_ICG	Systemic vascular resistance index	x1	DS.m²/cm5	-100	149760	MDC_RES_VASC_SYS_INDEX	MDC	1.6.3.149760	MDC_DIM_DYNE_SEC_M_SQ_PER_CM_5
+QI_ICG	quality index	x1	%	-100	2380	COMEN_QI_ICG	99COMEN	1.6.3.2380	MDC_DIM_PERCENT
+DO2I_ICG	"Estimated O2 Delivery, normalized by body surface area"	x1	mL/min/ m²	-100	150668	MDC_SAT_O2_DELIV_INDEX	MDC	1.6.3.150668	MDC_DIM_MILLI_L_PER_MIN_PER_M_SQ
+BIS MOUDLE									
+BIS(IOC)	bispectral index	x1	%	-100	153644	MDC_EEG_BISPECTRAL_INDEX	MDC	1.12.1.153644	MDC_DIM_DIMLESS
+EMG	electromyograph	x1	%	-100	153916	MDC_EMG_ELEC_POTL_MUSCL	MDC	1.12.1.153916	MDC_DIM_DECIBEL
+ESR	Suppression ratio	x1	%	-100	155024	MDC_EEG_PAROX_CRTX_BURST_SUPPRN	MDC	1.12.1.155024	MDC_DIM_PERCENT
+SQI	signal quality index	x1	%	-100	153636	MDC_EEG_SIGNAL_QUALITY_INDEX	MDC	1.12.1.153636	MDC_DIM_PERCENT
+SEF	Spectral Edge Frequency	x1	Hz	-100	153992	MDC_EEG_FREQ_PWR_SPEC_CRTX_SPECTRAL_EDGE	MDC	1.12.1.153992	MDC_DIM_HZ
+BC	Burst Count	x1	min-1	-100	154028	MDC_EEG_NUM_SPK	MDC	1.12.1.154028	MDC_DIM_PER_MIN
+TP	Total Power	x1	dB	-100	154040	MDC_EEG_PWR_SPEC_TOT	MDC	1.12.1.154040	MDC_DIM_DECIBEL
+AG MOUDLE									
+CO2Et_AG	Inspired Minimum CO2	x1	mmhg	-100	151928	MDC_VENT_AWAY_CO2_ET	MDC	1.14.1.151928	MDC_DIM_PERCENT
+CO2Fi_AG	Inspired C2O	x1	mmhg	-100	151936	MDC_VENT_AWAY_CO2_INSP	MDC	1.14.1.151936	MDC_DIM_PERCENT
+O2Et_AG	End-Tidal O2	x1	%	-100	152440	MDC_CONC_AWAY_O2_ET	MDC	1.9.1.152440	MDC_DIM_PERCENT
+O2Fi_AG	Inspired O2	x1	%	-100	152196	MDC_CONC_AWAY_O2_INSP	MDC	1.9.1.152196	MDC_DIM_PERCENT
+N2OEt_AG	End-Tidal N2O	x1	%	-100	152108	MDC_CONC_AWAY_N2O_ET	MDC	1.9.1.152108	MDC_DIM_PERCENT
+N2OFi_AG	Inspired N2O	x1	%	-100	152192	MDC_CONC_AWAY_N2O_INSP	MDC	1.9.1.152192	MDC_DIM_PERCENT
+AAEt_AG	End-Tidal Anesthetic	x10	%	-100	152460	MDC_CONC_AWAY_AGENT_ET	MDC	1.9.1.152460	MDC_DIM_PERCENT
+AAFi_AG	Inspired Anesthetic Agent	x10	%	-100	152464	MDC_CONC_AWAY_AGENT_INSP	MDC	1.9.1.152464	MDC_DIM_PERCENT
+HALEt_AG	End-Tidal Halothane	x10	%	-100	152092	MDC_CONC_AWAY_HALOTH_ET	MDC	1.9.1.152092	MDC_DIM_PERCENT
+HALFi_AG	Inspired Halothane	x10	%	-100	152176	MDC_CONC_AWAY_HALOTH_INSP	MDC	1.9.1.152176	MDC_DIM_PERCENT
+ENFEt_AG	Inspired Enflurane	x10	%	-100	152088	MDC_CONC_AWAY_ENFL_ET	MDC	1.9.1.152088	MDC_DIM_PERCENT
+ENFFi_AG	End-Tidal Enflurane	x10	%	-100	152172	MDC_CONC_AWAY_ENFL_INSP	MDC	1.9.1.152172	MDC_DIM_PERCENT
+ISOEt_AG	End-Tidal Isoflurane	x10	%	-100	152100	MDC_CONC_AWAY_ISOFL_ET	MDC	1.9.1.152100	MDC_DIM_PERCENT
+ISOFi_AG	Inspired Isoflurane	x10	%	-100	152184	MDC_CONC_AWAY_ISOFL_INSP	MDC	1.9.1.152184	MDC_DIM_PERCENT
+SEVEt_AG	End-Tidal Sevoflurane	x10	%	-100	152096	MDC_CONC_AWAY_SEVOFL_ET	MDC	1.9.1.152096	MDC_DIM_PERCENT
+SEVFi_AG	Inspired Sevoflurane	x10	%	-100	152180	MDC_CONC_AWAY_SEVOFL_INSP	MDC	1.9.1.152180	MDC_DIM_PERCENT
+DESEt_AG	End-Tidal Desflurane	x10	%	-100	152084	MDC_CONC_AWAY_DESFL_ET	MDC	1.9.1.152084	MDC_DIM_PERCENT
+DESFi_AG	Inspired Desflurane	x10	%	-100	152168	MDC_CONC_AWAY_DESFL_INSP	MDC	1.9.1.152168	MDC_DIM_PERCENT
+AwRR_AG	Air Way Respiration Rate	x1	rpm	-100	151610	MDC_VENT_CO2_RESP_RATE	MDC	1.14.1.151610	MDC_DIM_RESP_PER_MIN
+MAC_AG	Minimum Alveolar Concentration	x100	mmhg	-100	152872	MDC_CONC_MAC	MDC	1.9.1.152872	MDC_DIM_DIMLESS
+CO2 MOUDLE									
+CO2Et	End tidal CO2	x1	mmhg	-100	151708	MDC_CONC_AWAY_CO2_ET	MDC	1.8.1.151708	MDC_DIM_PERCENT
+CO2Fi	Inspired Minimum CO2	x1	mmhg	-100	151716	MDC_CONC_AWAY_CO2_INSP	MDC	1.8.1.151716	MDC_DIM_PERCENT
+AwRR	Air Way Respiration Rate	x1	rpm	-100	151594	MDC_CO2_RESP_RATE	MDC	1.8.1.151594	MDC_DIM_PERCENT
+OXYGEN MOUDLE									
+OXYGEN_O2	Generic oxigen measurement label	x1	%	-100	151908	MDC_CONC_AWAY_O2	MDC	1.22.1.151908	MDC_DIM_PERCENT
+RM MOUDLE									
+RM_PEEP	Positive End Expiratory Pressure	x1	cmH2O	-100	151804	MDC_PRESS_AWAY_END_EXP_POS	MDC	1.11.1.151804	MDC_DIM_CM_H2O
+RM_PIP	Peak Inspiratory Pressure	x1	cmH2O	-100	151817	MDC_PRESS_AWAY_INSP_PEAK	MDC	1.11.1.151817	MDC_DIM_CM_H2O
+RM_MVE	Minute Volume (Exp Spontaneous)	x1	L/min	-100	151884	MDC_VOL_MINUTE_AWAY_EXP	MDC	1.11.3.151884	MDC_DIM_L_PER_MIN
+RM_RR	Airway Respiration Rate	x1	rpm	-100	151570	MDC_AWAY_RESP_RATE	MDC	1.11.4.151570	MDC_DIM_RESP_PER_MIN
+RM_PPLAT	Plateau Pressure	x1	cmH2O	-100	151784	MDC_PRESS_RESP_PLAT	MDC	1.11.1.151784	MDC_DIM_CM_H2O
+RM_PMEAN	Mean Airway Pressure. Printer Context	x1	cmH2O	-100	151819	MDC_PRESS_AWAY_INSP_MEAN	MDC	1.11.1.151819	MDC_DIM_CM_H2O
+RM_TVI	Expired Tidal Volume  Inspiratory	x1	mL	-100	152660	MDC_VOL_AWAY_TIDAL_INSP	MDC	1.11.3.152660	MDC_DIM_MILLI_L
+RM_TVE	Expired Tidal Volume  mechanical	x1	mL	-100	152664	MDC_VOL_AWAY_TIDAL_EXP	MDC	1.11.3.152664	MDC_DIM_MILLI_L
+RM_MVI	Airway Minute Volume Inspiratory	x1	L/min	-100	151888	MDC_VOL_MINUTE_AWAY_INSP	MDC	1.11.3.151888	MDC_DIM_L_PER_MIN
+RM_PIF	Peak Inspiratory Flow	x1	L/min	-100	151773	MDC_FLOW_AWAY_INSP_MAX	MDC	1.11.2.151773	MDC_DIM_L_PER_MIN
+RM_PEF	Peak Expiratory Flow	x1	L/min	-100	151769	MDC_FLOW_AWAY_EXP_MAX	MDC	1.11.2.151769	MDC_DIM_L_PER_MIN
+RM_IE	I:E ratio denominator (X 100)	x1	dim	-100	151832	MDC_RATIO_IE	MDC	1.11.4.151832	MDC_DIM_DIMLESS 
+RM_COMPL	Lung Compliance	x1	ml*cmH2O-1	-100	151688	MDC_COMPL_LUNG	MDC	1.11.4.151688	MDC_DIM_MILLI_L_PER_CM_H2O
+RM_RAW	Static Lung Resistance	x1	cmH2O*l-1*s-1	-100	151840	MDC_RES_AWAY	MDC	1.11.4.151840	MDC_DIM_CM_H2O_PER_L_PER_SEC
+RM_FEV10	RM_FEV10	x1	%	-100	152586	MDC_VOL_AWAY_EXP_FORCED_1S	MDC	1.11.4.152586	MDC_DIM_PERCENT
+RM_RSBI	RM_RSBI	x1	Respirations*min-1*l-1	-100	152860	MDC_RESP_RAPID_SHALLOW_BREATHING_INDEX	MDC	1.11.4.152860	MDC_DIM_BREATHS_PER_MIN_PER_L
+RM_WOB	RM_WOB	x1	J/L	-100	2430	COMEN_RM_WOB	99COMEN	1.11.4.2430	COMEN_DIM_JOULES_PER_L
+RM_C20	RM_C20	x1	cmH2O/ml	-100	2431	COMEN_RM_C20	99COMEN	1.11.4.2431	COMEN_DIM_CM_H2O_PER_MILLI_L
+RM_CDYN	RM_CDYN	x1	ml*cmH2O-1	-100	2432	COMEN_RM_CDYN	99COMEN	1.11.4.2432	MDC_DIM_MILLI_L_PER_CM_H2O
+RM_CSTAT	RM_CSTAT	x1	ml*cmH2O-1	-100	2433	COMEN_RM_CSTAT	99COMEN	1.11.4.2433	MDC_DIM_MILLI_L_PER_CM_H2O
+NMT MOUDLE									
+NMT_TOFCNT	NMT_TOFCNT	x1	dim	-100	2460	COMEN_NMT_TOFCNT	99COMEN	1.16.1.2460	MDC_DIM_DIMLESS
+NMT_TOFRAT	NMT_TOFRAT	x1	%	-100	2461	COMEN_NMT_TOFRAT	99COMEN	1.16.1.2461	MDC_DIM_PERCENT
+NMT_T1	NMT_T1	x1	%	-100	2462	COMEN_NMT_T1	99COMEN	1.16.1.2462	MDC_DIM_PERCENT
+NMT_DBSCNT	NMT_DBSCNT	x1	%	-100	2463	COMEN_NMT_DBSCNT	99COMEN	1.16.1.2463	MDC_DIM_PERCENT
+NMT_DBSRAT	NMT_DBSRAT	x1	dim	-100	2464	COMEN_NMT_DBSRAT	99COMEN	1.16.1.2464	MDC_DIM_DIMLESS 
+NMT_PTC	NMT_PTC	x1	dim	-100	2465	COMEN_NMT_PTC	99COMEN	1.16.1.2465	MDC_DIM_DIMLESS 
+O3 MOUDLE									
+O3_RSO2_1	O3_RSO2_1	x1	%	-100	2470	COMEN_O3_RSO2_1	99COMEN	1.24.1.2470	MDC_DIM_PERCENT
+O3_RSO2_2	O3_RSO2_2	x1	%	-100	2470	COMEN_O3_RSO2_2	99COMEN	1.24.2.2470	MDC_DIM_PERCENT
+O3_DBASE_1	O3_DBASE_1	x1	%	-100	2471	COMEN_O3_DBASE_1	99COMEN	1.24.1.2471	MDC_DIM_PERCENT
+O3_DBASE_2	O3_DBASE_2	x1	%	-100	2471	COMEN_O3_DBASE_2	99COMEN	1.24.2.2471	MDC_DIM_PERCENT
+O3_DSPO2_1	O3_DSPO2_1	x1	%	-100	2472	COMEN_O3_DSPO2_1	99COMEN	1.24.1.2472	MDC_DIM_PERCENT
+O3_DSPO2_2	O3_DSPO2_2	x1	%	-100	2472	COMEN_O3_DSPO2_2	99COMEN	1.24.2.2472	MDC_DIM_PERCENT
+O3_AUC_1	O3_AUC_1	x1	minutes*% 	-100	2473	COMEN_O3_AUC_1	99COMEN	1.24.1.2473	COMEN_DIM_MIN_PERCENT 
+O3_AUC_2	O3_AUC_2	x1	minutes*% 	-100	2473	COMEN_O3_AUC_2	99COMEN	1.24.2.2473	COMEN_DIM_MIN_PERCENT 
+SEDLINE MOUDLE									
+SEDLINE_PSI	SEDLINE_PSI	x1	%	-100	2480	COMEN_SEDLINE_PSI	99COMEN	1.17.1.2480	MDC_DIM_PERCENT
+SEDLINE_ARTF	SEDLINE_ARTF	x1	%	-100	2481	COMEN_SEDLINE_ARTF	99COMEN	1.17.1.2481	MDC_DIM_PERCENT
+SEDLINE_EMG	SEDLINE_EMG	x1	%	-100	153640	MDC_EMG_ELEC_POTL_MUSCL	MDC	1.17.1.153640	MDC_DIM_PERCENT
+SEDLINE_SR	SEDLINE_SR	x1	%	-100	2482	COMEN_SEDLINE_SR	99COMEN	1.17.1.2482	MDC_DIM_PERCENT
+PATIENT									
+PATISPACE	Patient pace	x1			2006	COMEN_PATISPACE	99COMEN		
+BLOODTYPE	Patient blood type	x1			2007	COMEN_BLOODTYPE	99COMEN		
+HEIGHT	Patient height	x1	cm		188740	MDC_LEN_BODY_ACTUAL	MDC	1.10.1.188740	MDC_DIM_CENTI_M
+WEIGHT	Patient weight	x1	kg		188736	MDC_MASS_BODY_ACTUAL	MDC	1.10.1.188736	MDC_DIM_G
+AGE	Patient age	x1		-1	2010	COMEN_AGE	99COMEN		
+									
+									
+									
+									
+									
+									
+B.2 Patient Observations Field Codes									
+Label	Description	Value Range	Data Type	Numeric Code (OBX-3.1)	Text code (OBX-3.2)	Code System (OBX-3.3)			
+PATIENTID	Patient ID 	24 characters	ST	2003	2003	COMEN_PATIENTID	99COMEN		
+PATNAME	"Patient Name
+"	48 characters	ST	2000	2000	COMEN_PATNAME	99COMEN		
+FIRSTNAME	" First Name
+"	24 characters	ST	2001	2001	COMEN_FIRSTNAME	99COMEN		
+GIVENNAME	" Last Name
+"	24 characters	ST	2002	2002	COMEN_GIVENNAME	99COMEN		
+PATBIRTH	"
+ Birth Data
+"	Format:YYYYMMDD	TS	2004	2004	COMEN_PATBIRTH	99COMEN		
+PATSEX	"Patient Sex
+"	"Male:M
+Female:F
+Unknow:U
+"	ST	2005	2005	COMEN_PATSEX	99COMEN		
+PATISPACE	"
+Patient Pace"	"0:Off
+1:On
+2:Unknow
+"	NM	2006	2006	COMEN_PATISPACE	99COMEN		
+BLOODTYPE	"Blood type 
+"	"0:Unknow
+1:A
+2:B
+3:AB
+4:O
+5:NA
+"	NM	2007	2007	COMEN_BLOODTYPE	99COMEN		
+HEIGHT	" Height 
+"	10~250	NM	188740	188740	MDC_LEN_BODY_ACTUAL	MDC		
+WEIGHT	" Weight 
+"	10~500	NM	188736	188736	MDC_MASS_BODY_ACTUAL	MDC		
+AGE	" Age 
+"		NM	2010	2010	COMEN_AGE	99COMEN		
+ROOMNUM	Room Num			2011	2011	COMEN_ROOMNUM	99COMEN		
+BEDNUM	"Bed Num
+"	0~9999999999	NM	2012	2012	COMEN_BEDNUM	99COMEN		
+NETBEDNUM	"Net. Bed Num
+"	0~255	NM	2013	2013	COMEN_NETBEDNUM	99COMEN		
+DOCNAME	"Doctor Name
+"		NM	2014	2014	COMEN_DOCNAME	99COMEN		
+PATTYPE	Patient Type	"0:Adult
+1:Pediatric
+2:Neonate
+"			2015	COMEN_PATTYPE	99COMEN		

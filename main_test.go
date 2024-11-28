@@ -59,12 +59,12 @@ func TestMain(t *testing.T) {
 	// readRef()
 	// return
 
-	hl7mesgsub := `MSH|^~\&|C80||||20121113202904||ORU^R01|301211132029049056|P|2.6` + "\r" +
+	hl7mesgsub := `MSH|^~\&|C80||||20121113202904||ORU^R01|301211132029049096|P|2.6` + "\r" +
 		`EVN|A04|20231030145221+0800|` + "\r" +
 		`PID|||60000028||张三^名^中间名||20231030|M||1002-5|住址^^^^邮政编码||XXXXX：|XXXXX：|||||XXXXX：||||||||||||||||自定义1^自定义1名称|自定义2^自定义2名称||自定义3^自定义3名称|自定义4^自定义4名称` + "\r" +
 		`PV1||I|XXXX^1^1^ADT Server^^^^^XX-XX-XX-00-00-XX-XX-XX^MRD#XX-XX-XX-XX-XX-XX-XX-XX|&&0|||^XXXX|^XXXX||||||||||N|XXXX|||||||||||||||||||||||自定义1^自定义1名称|自定义2^自定义2名称|20231030000000+0800||||||自定义3^自定义3名称||自定义4^自定义4名称` + "\r" +
 		`OBR||||69952^MDC_DEV_MON_PT_PHYSIO_MULTI_PARAM^MDC|||20131213202904|` + "\r" +
-		`OBX||NM|68060^MDC_ATTR_PT_HEIGHT||169.0||||||F` + "\r" +
+		`OBX||NM|68060^MDC_ECG_HEART_RATE||169.0||||||F` + "\r" +
 		`OBX||NM|68063^MDC_ATTR_PT_WEIGHT||59.0||||||F` + "\r" +
 		`OBX||ST|2302^MNDRY_ATTR_PT_BLOOD_TYPE||AB||||||F` + "\r"
 	hl7mesg := "\v" + hl7mesgsub + "\x1C" + "\r"

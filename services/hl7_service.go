@@ -117,6 +117,11 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 			for _, obx := range item.OBX {
 				obId := obx.ObservationIdentifier
 				identifierText := obId.GetSubField(1)
+				sysVal := GetReferences().Find(identifierText)
+				if sysVal != "" {
+					identifierText = sysVal
+				}
+
 				ranges := obx.ReferenceRange.GetSubFields()
 				di := base_model.HospitalReporDetailBaseModel{
 					HospitalReportMasterId: masterReport.Id,

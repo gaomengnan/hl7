@@ -53,14 +53,11 @@ func readRef() {
 	if err := scaneer.Err(); err != nil {
 		fmt.Println("Error reading file:", err)
 	}
-
-
-	fmt.Println(maps[0])
 }
 
 func TestMain(t *testing.T) {
-	readRef()
-	return
+	// readRef()
+	// return
 
 	hl7mesgsub := `MSH|^~\&|C80||||20121113202904||ORU^R01|301211132029049056|P|2.6` + "\r" +
 		`EVN|A04|20231030145221+0800|` + "\r" +
@@ -90,7 +87,7 @@ func TestMain(t *testing.T) {
 	// MSH|^~\&|||||||ACK^|1301|P|2.6
 
 	// 发送消息
-	_, err = conn.Write([]byte(hl7mesg))
+	_, err = conn.Write([]byte(hl7mesg + hl7mesg))
 	if err != nil {
 		log.Fatalf("Failed to send message: %v", err)
 	}

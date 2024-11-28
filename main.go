@@ -9,7 +9,6 @@ import (
 	"os"
 	"pkg/core/app"
 	"pkg/core/database"
-	"strings"
 
 	"hl7/services"
 	"hl7/utils"
@@ -51,10 +50,11 @@ func main() {
 }
 
 func process(conn net.Conn) {
+	hl7Service := services.NewHL7Service()
 	defer func() {
 		if r := recover(); r != nil {
 			fmt.Printf("exception recover %v", r)
-			ACK(cast.ToString(r), conn)
+			hl7Service.ACK(cast.ToString(r), conn)
 		}
 		err := conn.Close()
 		if err != nil {
@@ -62,7 +62,6 @@ func process(conn net.Conn) {
 		}
 	}()
 	fmt.Printf("Connected to: %s\n", conn.RemoteAddr().String())
-	hl7Service := services.NewHL7Service()
 	reader := bufio.NewReader(conn)
 	buffer := make([]byte, 1024) // 用于存储从 TCP 读取的数据
 	var messageBuffer bytes.Buffer
@@ -75,6 +74,8 @@ func process(conn net.Conn) {
 		data := buffer[:n]
 		// 处理读取到的数据
 		for _, b := range data {
+			// hl7 协议标识开头
+			// 重置缓冲区数据
 			if b == 0x0B {
 				messageBuffer.Reset() // 清空缓冲区，准备接收新消息
 			}
@@ -88,12 +89,12 @@ func process(conn net.Conn) {
 					messages, err := decoder.Decode()
 					if err != nil {
 						// log.Print(err)
-						ACK(err.Error(), conn)
+						hl7Service.ACK(err.Error(), conn)
 					}
 
 					if len(messages) > 0 {
 						if err := hl7Service.Locality(messages); err != nil {
-							ACK(err.Error(), conn)
+							hl7Service.ACK(err.Error(), conn)
 							// log.Println(err)
 							continue
 						}
@@ -102,9 +103,9 @@ func process(conn net.Conn) {
 							fmt.Println("版本ID: " + parsedMessage.MSH.VersionID)
 							fmt.Println("查询类型: " + parsedMessage.MSH.MessageType)
 							fmt.Println("确认状态: " + parsedMessage.MSA.AcknowledgmentCode)
-							msg := `MSH|^~\&|||||||ACK^|%s|%s|%s` + "\r" + `MSA|AA|%s||` + "\r"
-							msg = fmt.Sprintf(msg, parsedMessage.MSH.ControlID, parsedMessage.MSH.ProcessingID, parsedMessage.MSH.VersionID, parsedMessage.MSH.ControlID)
-							ACK(msg, conn)
+							// msg := `MSH|^~\&|||||||ACK^|%s|%s|%s` + "\r" + `MSA|AA|%s||` + "\r"
+							// msg = fmt.Sprintf(msg, parsedMessage.MSH.ControlID, parsedMessage.MSH.ProcessingID, parsedMessage.MSH.VersionID, parsedMessage.MSH.ControlID)
+							hl7Service.ACK(parsedMessage.NewAckInfo(), conn)
 						}
 					}
 					messageBuffer.Reset()
@@ -113,21 +114,4 @@ func process(conn net.Conn) {
 			}
 		}
 	}
-}
-
-func ACK(msg string, conn net.Conn) (err error) {
-	// 	msg := `MSH|^~\&||||||ACK^|%s|%s|%s\r
-	// MSA|AA|%s||\r`
-	// 发送 ACK 响应
-	if !strings.HasSuffix(msg, "\r") {
-		msg = msg + "\r"
-	}
-	_, err = conn.Write([]byte(msg))
-	if err != nil {
-		fmt.Println("Error sending ACK:", err)
-		return
-	}
-	fmt.Println("ACK sent.")
-	fmt.Println(msg)
-	return
 }

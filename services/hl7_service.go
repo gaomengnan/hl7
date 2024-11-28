@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"net"
 	"pkg/core/database"
 	base_model "pkg/models"
 	"strings"
@@ -146,4 +147,21 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 		}
 		return nil
 	})
+}
+
+func (HL7Service) ACK(msg string, conn net.Conn) (err error) {
+	// 	msg := `MSH|^~\&||||||ACK^|%s|%s|%s\r
+	// MSA|AA|%s||\r`
+	// 发送 ACK 响应
+	if !strings.HasSuffix(msg, "\r") {
+		msg = msg + "\r"
+	}
+	_, err = conn.Write([]byte(msg))
+	if err != nil {
+		fmt.Println("Error sending ACK:", err)
+		return
+	}
+	fmt.Println("ACK sent.")
+	fmt.Println(msg)
+	return
 }

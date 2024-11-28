@@ -1,6 +1,9 @@
 package models
 
-import "strings"
+import (
+	"fmt"
+	"strings"
+)
 
 type HL7StringType string
 
@@ -108,4 +111,12 @@ func (hl HL7StringType) GetSubFields() []string {
 
 func (hl HL7StringType) String() string {
 	return string(hl)
+}
+
+
+// hl7 ack 消息
+func (hl HL7Message) NewAckInfo() string {
+	msg := `MSH|^~\&|||||||ACK^|%s|%s|%s` + "\r" + `MSA|AA|%s||` + "\r"
+	msg = fmt.Sprintf(msg, hl.MSH.ControlID, hl.MSH.ProcessingID, hl.MSH.VersionID, hl.MSH.ControlID)
+	return msg
 }

@@ -10,6 +10,7 @@ import (
 	"pkg/core/app"
 	"pkg/core/database"
 
+	// "hl7/models"
 	"hl7/services"
 	"hl7/utils"
 
@@ -38,6 +39,10 @@ func main() {
 	defer listener.Close()
 	fmt.Printf("TCP Server listening on %s\n", address)
 
+	messageChan := make(chan *services.HL7Storage, 1000)
+
+	go messageHandler(messageChan)
+
 	// 接受设备连接
 	for {
 		conn, err := listener.Accept()
@@ -45,11 +50,11 @@ func main() {
 			log.Printf("Error accepting connection: %v\n", err)
 			continue
 		}
-		go process(conn)
+		go process(conn, messageChan)
 	}
 }
 
-func process(conn net.Conn) {
+func process(conn net.Conn, ch chan *services.HL7Storage) {
 	hl7Service := services.NewHL7Service()
 	defer func() {
 		if r := recover(); r != nil {
@@ -61,7 +66,7 @@ func process(conn net.Conn) {
 			return
 		}
 	}()
-	fmt.Printf("Connected to: %s\n", conn.RemoteAddr().String())
+	fmt.Printf("Connected to: %s \n", conn.RemoteAddr().String())
 	reader := bufio.NewReader(conn)
 	buffer := make([]byte, 1024) // 用于存储从 TCP 读取的数据
 	var messageBuffer bytes.Buffer
@@ -71,7 +76,12 @@ func process(conn net.Conn) {
 		if err != nil {
 			break
 		}
+
 		data := buffer[:n]
+		// timestamp := time.Now().Format("20060102_150405")
+		// filename := fmt.Sprintf("rece_data_%s.txt", timestamp)
+		// ioutil.WriteFile("./hl7_temp/" + filename, data, 0644)
+
 		// 处理读取到的数据
 		for _, b := range data {
 			// hl7 协议标识开头
@@ -88,30 +98,43 @@ func process(conn net.Conn) {
 					decoder := utils.NewDecoder(messageBuffer.Bytes())
 					messages, err := decoder.Decode()
 					if err != nil {
-						// log.Print(err)
-						hl7Service.ACK(err.Error(), conn)
+						log.Print(err)
+						continue
+						// hl7Service.ACK(err.Error(), conn)
 					}
 
 					if len(messages) > 0 {
-						if err := hl7Service.Locality(messages); err != nil {
-							hl7Service.ACK(err.Error(), conn)
-							// log.Println(err)
-							continue
-						}
-						for _, parsedMessage := range messages {
-							fmt.Println("消息ID: " + parsedMessage.MSH.ControlID)
-							fmt.Println("版本ID: " + parsedMessage.MSH.VersionID)
-							fmt.Println("查询类型: " + parsedMessage.MSH.MessageType)
-							fmt.Println("确认状态: " + parsedMessage.MSA.AcknowledgmentCode)
-							// msg := `MSH|^~\&|||||||ACK^|%s|%s|%s` + "\r" + `MSA|AA|%s||` + "\r"
-							// msg = fmt.Sprintf(msg, parsedMessage.MSH.ControlID, parsedMessage.MSH.ProcessingID, parsedMessage.MSH.VersionID, parsedMessage.MSH.ControlID)
-							hl7Service.ACK(parsedMessage.NewAckInfo(), conn)
-						}
+						ch <- services.NewHL7Storage(conn, messages)
 					}
+
 					messageBuffer.Reset()
 					// return messageBuffer.Bytes(), nil
 				}
 			}
+		}
+	}
+}
+
+func messageHandler(messageChan chan *services.HL7Storage) {
+	for msg := range messageChan {
+		// fmt.Printf("%#v \n", msg)
+		hl7Service := services.NewHL7Service()
+		msgs := msg.Messages
+
+		// 处理消息
+		if err := hl7Service.Locality(msgs); err != nil {
+			hl7Service.ACK(err.Error(), msg.Conn)
+			continue
+		}
+
+		for _, parsedMessage := range msgs {
+			fmt.Println("消息ID: " + parsedMessage.MSH.ControlID)
+			fmt.Println("版本ID: " + parsedMessage.MSH.VersionID)
+			fmt.Println("查询类型: " + parsedMessage.MSH.MessageType)
+			fmt.Println("确认状态: " + parsedMessage.MSA.AcknowledgmentCode)
+			// msg := `MSH|^~\&|||||||ACK^|%s|%s|%s` + "\r" + `MSA|AA|%s||` + "\r"
+			// msg = fmt.Sprintf(msg, parsedMessage.MSH.ControlID, parsedMessage.MSH.ProcessingID, parsedMessage.MSH.VersionID, parsedMessage.MSH.ControlID)
+			hl7Service.ACK(parsedMessage.NewAckInfo(), msg.Conn)
 		}
 	}
 }

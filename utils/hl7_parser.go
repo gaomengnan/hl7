@@ -151,8 +151,8 @@ func (d *Decoder) Decode() (out []*models.HL7Message, err error) {
 	// 	return nil, err
 	// }
 	buf := d.bytes
-	fmt.Println("Receive RawData.")
-	fmt.Println(string(buf))
+	fmt.Printf("Receive RawData: %#v", string(buf))
+
 	saveFile(string(buf))
 	buffs := d.Split(buf)
 	if len(buffs) == 0 {

@@ -35,3 +35,6 @@ macos:
 .PHONY: build-all
 build-all: clean linux macos
 	@echo "All binaries built successfully!"
+
+run:
+	@go run .

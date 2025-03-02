@@ -1,7 +1,6 @@
 package services
 
 import (
-	"encoding/json"
 	"errors"
 	"fmt"
 	"net"
@@ -19,7 +18,8 @@ import (
 type HL7Service struct{}
 
 func NewHL7Service() *HL7Service {
-	return &HL7Service{}
+	ser := &HL7Service{}
+	return ser
 }
 
 func (HL7Service) Locality(messages []*models.HL7Message) error {
@@ -27,10 +27,11 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 	// ora := database.Oracle.GetDB()
 
 	return db.Transaction(func(tx *gorm.DB) error {
-		master := base_model.NewHospitalReporMmasterModel(tx)
-		detail := base_model.NewHospitalReporDetailModel(tx)
-		logModelObj := base_model.NewHospitalReporOriginDataModel(tx)
+		// master := base_model.NewHospitalReporMmasterModel(tx)
+		// detail := base_model.NewHospitalReporDetailModel(tx)
+		// logModelObj := base_model.NewHospitalReporOriginDataModel(tx)
 		patientModel := models.PatientModel{}
+		reportModel := models.NewKmModel()
 
 		for _, item := range messages {
 			// 报告单号使用消息ID
@@ -38,12 +39,10 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 			obDateTime := item.OBR.ObservationDateTime
 
 			reportNo := "KMCMS" + controlId.String()
-			reportMatched, _ := master.ReportInfo(base_model.ReportMasterWhere{
-				ReportNo: reportNo,
-			})
+			reportMatched, _ := reportModel.GetByReportNo(tx, reportNo)
 
 			// 已经处理过当前消息
-			if reportMatched.Id > 0 {
+			if reportMatched.ID > 0 {
 				return nil
 			}
 
@@ -63,7 +62,7 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 			// 	reportTime = report.REPORTDATETIME.Time.Format("2006-01-02 15:04:05")
 			// 	reportDate = report.REPORTDATETIME.Time.Format("2006-01-02")
 			// }
-			name := item.PID.PatientName
+			// name := item.PID.PatientName
 			// fmt.Println(name)
 			// fmt.Println(name.GetSubFields())
 			patientId := item.PID.PatientIdentifier.String()
@@ -84,36 +83,22 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 
 			patientIdNo := patientRecords[0].PATIENTIDENTIFYNO.String
 
-			masterReport := base_model.HospitalReporMmasterBaseModel{
-				IsSyncTracker:       1,
-				ReportSource:        base_model.ReportSourceoutHospital,
-				PatientName:         strings.Join(name.GetSubFields(), ""),
-				PatientIdentifyNo:   patientIdNo,
-				PatientId:           patientId,
-				ReportType:          "kmcms",
-				ReportName:          "监护仪",
-				ReportNo:            reportNo,
-				ReportTime:          base_model.ToSQLNullTime(reportTime),
-				ReportDate:          reportDate,
-				ReportDoctor:        "",
-				DiagnosisTime:       "",
-				DiagnosisDoctorName: "",
-				AuditTime:           base_model.ToSQLNullTime(""),
-				AuditDoctor:         "",
-				CheckTime:           base_model.ToSQLNullTime(""),
-				ReqTime:             base_model.ToSQLNullTime(""),
-			}
-			err = master.ReportStore(&masterReport)
-			if err != nil {
-				// 如果是唯一索引重复了, 继续执行
-				if mysqlErr, ok := err.(*mysql.MySQLError); ok && mysqlErr.Number == 1062 {
-					continue
-				}
-				return fmt.Errorf("创建reportMster失败: %s", err.Error())
+			masterReport := models.KmcmsReport{
+				// IsSyncTracker:       1,
+				ReportSource:      base_model.ReportSourceoutHospital,
+				PatientName:       patientRecords[0].PATIENTNAME.String,
+				PatientIdentifyNo: patientIdNo,
+				PatientID:         patientId,
+				ReportType:        "kmcms",
+				ReportName:        "监护仪",
+				ReportNo:          reportNo,
+				ReportTime:        base_model.ToSQLNullTime(reportTime),
+				ReportDate:        reportDate,
+				ReportDoctor:      "",
 			}
 
 			// 指标数据
-			var detailInputs []base_model.HospitalReporDetailBaseModel
+			var detailInputs models.KMDimensions
 			for _, obx := range item.OBX {
 				obId := obx.ObservationIdentifier
 				identifierText := obId.GetSubField(1)
@@ -123,12 +108,12 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 				}
 
 				ranges := obx.ReferenceRange.GetSubFields()
-				di := base_model.HospitalReporDetailBaseModel{
-					HospitalReportMasterId: masterReport.Id,
-					Name:                   identifierText,
-					Value:                  obx.ObservationValue.String(),
-					Units:                  obx.Units.String(),
-					Status:                 obx.AbnormalFlags.String(),
+				di := models.KMDimension{
+					// HospitalReportMasterId: masterReport.ID,
+					Name:   identifierText,
+					Value:  obx.ObservationValue.String(),
+					Units:  obx.Units.GetSubField(1),
+					Status: obx.AbnormalFlags.String(),
 				}
 
 				if len(ranges) > 0 {
@@ -136,18 +121,29 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 				}
 				detailInputs = append(detailInputs, di)
 			}
-			err = detail.ReportBatchStore(detailInputs)
+
+			masterReport.Dimensions = detailInputs
+			err = reportModel.Add(tx, &masterReport)
 			if err != nil {
-				return fmt.Errorf("创建reportMsterDetail失败: %s", err.Error())
+				// 如果是唯一索引重复了, 继续执行
+				if mysqlErr, ok := err.(*mysql.MySQLError); ok && mysqlErr.Number == 1062 {
+					continue
+				}
+				return fmt.Errorf("创建reportMster失败: %s", err.Error())
 			}
 
-			jsoned, _ := json.Marshal(messages)
-			err = logModelObj.ReportLogStore(base_model.HospitalReporOriginDataBaseModel{
-				HospitalReportMasterId: masterReport.Id, Data: string(jsoned),
-			})
-			if err != nil {
-				return fmt.Errorf("创建reportMsterDetail失败: %s", err.Error())
-			}
+			// err = detail.ReportBatchStore(detailInputs)
+			// if err != nil {
+			// 	return fmt.Errorf("创建reportMsterDetail失败: %s", err.Error())
+			// }
+
+			// jsoned, _ := json.Marshal(messages)
+			// err = logModelObj.ReportLogStore(base_model.HospitalReporOriginDataBaseModel{
+			// 	HospitalReportMasterId: masterReport.ID, Data: string(jsoned),
+			// })
+			// if err != nil {
+			// 	return fmt.Errorf("创建reportMsterDetail失败: %s", err.Error())
+			// }
 
 		}
 		return nil
@@ -166,7 +162,7 @@ func (HL7Service) ACK(msg string, conn net.Conn) (err error) {
 		fmt.Println("Error sending ACK:", err)
 		return
 	}
-	fmt.Println("ACK sent.")
-	fmt.Println(msg)
+
+	fmt.Printf("ACK sent: %#v", msg)
 	return
 }

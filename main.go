@@ -9,6 +9,7 @@ import (
 	"os"
 	"pkg/core/app"
 	"pkg/core/database"
+	plog "pkg/core/log"
 
 	// "hl7/models"
 	"hl7/services"
@@ -21,6 +22,7 @@ var DB = database.Mysql
 
 func main() {
 	app.ConfigInit()
+	app.LoggerInit()
 	database.Setup("mysql")
 	database.Setup("oracle")
 

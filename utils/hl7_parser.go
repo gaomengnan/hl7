@@ -14,8 +14,10 @@ import (
 	"time"
 
 	"hl7/models"
+	pkglog "pkg/core/log"
 
 	"github.com/spf13/cast"
+	"go.uber.org/zap"
 )
 
 const (
@@ -151,7 +153,7 @@ func (d *Decoder) Decode() (out []*models.HL7Message, err error) {
 	// 	return nil, err
 	// }
 	buf := d.bytes
-	fmt.Printf("Receive RawData: %#v", string(buf))
+	pkglog.Logger.Info("Receive RawData: ", zap.String("buffer", string(buf)))
 
 	saveFile(string(buf))
 	buffs := d.Split(buf)

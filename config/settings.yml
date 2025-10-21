@@ -4,7 +4,7 @@ settings:
     domain: localhost:8084
     host: 0.0.0.0
     ishttps: false
-    mode: debug
+    mode: tracker2
     name: chongyi
     port: 8085
   database:

@@ -10,6 +10,16 @@ import (
 	"github.com/spf13/cast"
 )
 
+type PatientUserFromDB struct {
+	PatientUserID           uint   `gorm:"column:patient_user_id;primaryKey;autoIncrement"`
+	PatientName             string `gorm:"column:patient_name;size:50;not null"`
+	PatientIdentifyNo       string `gorm:"column:patient_identify_no;size:50;not null;index:idx_patient_identify_no"`
+	PatientIdentifyCardType uint8  `gorm:"column:patient_identify_card_type;default:1"` // 证件类型
+	HisSource               *uint8 `gorm:"column:his_source"`                           // 可空
+	HisPatientID            string `gorm:"column:his_patient_id;size:20;not null"`
+	HisPatientNo            string `gorm:"column:his_patient_no;size:50;not null"`
+}
+
 type PatientQuery struct {
 	Search            string `json:"Search" `     // 姓名/身份证号/门诊号/住院号
 	PatientNo         string `json:"patient_no" ` // 腕带号

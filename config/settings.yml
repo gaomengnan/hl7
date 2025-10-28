@@ -7,6 +7,16 @@ settings:
     mode: tracker2
     name: chongyi
     port: 8085
+  # 速率限制配置
+  rate_limiter:
+    enabled: true           # 是否启用速率限制
+    max_requests: 1         # 时间窗口内允许的最大请求数
+    window_seconds: 30      # 时间窗口大小（秒）
+    # 示例配置：
+    # - 每5秒最多3条: max_requests: 3, window_seconds: 5
+    # - 每10秒最多5条: max_requests: 5, window_seconds: 10
+    # - 每秒最多1条: max_requests: 1, window_seconds: 1
+    # - 每分钟最多2条: max_requests: 2, window_seconds: 60
   database:
     dbtype: mysql
     host: 127.0.0.1

@@ -74,7 +74,7 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 			patientId := item.PID.PatientIdentifier.String()
 
 			if patientId == "" {
-				return errors.New("PatientID Error")
+				return errors.New("Parse HL7 Error:  PatientID is empty")
 			}
 
 			patientRecords, _, err := patientModel.GetPatient(models.PatientQuery{

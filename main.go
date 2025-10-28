@@ -9,23 +9,51 @@ import (
 	"os"
 	"pkg/core/app"
 	"pkg/core/database"
+	"time"
+
 	plog "pkg/core/log"
 
-	// "hl7/models"
 	"hl7/services"
 	"hl7/utils"
 
 	"github.com/spf13/cast"
+	"github.com/spf13/viper"
 	"go.uber.org/zap"
 )
 
 var DB = database.Mysql
+
+// 全局速率限制器
+var rateLimiter *utils.SlidingWindowRateLimiter
 
 func main() {
 	app.ConfigInit()
 	app.LoggerInit()
 	database.Setup("mysql")
 	database.Setup("oracle")
+
+	// 直接从 viper 读取速率限制配置
+	rateLimitEnabled := viper.GetBool("settings.rate_limiter.enabled")
+	maxRequests := viper.GetInt("settings.rate_limiter.max_requests")
+	windowSeconds := viper.GetInt("settings.rate_limiter.window_seconds")
+
+	// 设置默认值
+	if maxRequests == 0 {
+		maxRequests = 1 // 默认每窗口3条消息
+	}
+	if windowSeconds == 0 {
+		windowSeconds = 30 // 默认5秒窗口
+	}
+
+	// 默认启用速率限制（除非明确设置为 false）
+	if rateLimitEnabled || maxRequests > 0 {
+		rateLimiter = utils.NewSlidingWindowRateLimiter(maxRequests, time.Duration(windowSeconds)*time.Second)
+		plog.Logger.Info("速率限制已启用",
+			zap.Int("最大请求数", maxRequests),
+			zap.Int("时间窗口(秒)", windowSeconds))
+	} else {
+		plog.Logger.Warn("速率限制未启用")
+	}
 
 	port := os.Getenv("PORT")
 	if port == "" {
@@ -70,6 +98,7 @@ func process(conn net.Conn, ch chan *services.HL7Storage) {
 		}
 	}()
 	fmt.Printf("Connected to: %s \n", conn.RemoteAddr().String())
+	// plog.Logger.Info("Connected to: ", zap.String("地址", conn.RemoteAddr().String()))
 	reader := bufio.NewReader(conn)
 	buffer := make([]byte, 1024) // 用于存储从 TCP 读取的数据
 	var messageBuffer bytes.Buffer
@@ -120,6 +149,18 @@ func process(conn net.Conn, ch chan *services.HL7Storage) {
 
 func messageHandler(messageChan chan *services.HL7Storage) {
 	for msg := range messageChan {
+		// 应用速率限制 - 达到限制时直接丢弃消息
+		if rateLimiter != nil && !rateLimiter.Allow() {
+			// plog.Logger.Warn("达到速率限制，丢弃消息",
+			// 	zap.Int("队列长度", len(messageChan)))
+
+			// 发送拒绝响应
+			hl7Service := services.NewHL7Service()
+			hl7Service.ACK("AR|Message processing rate exceeded, please try again later", msg.Conn)
+
+			continue // 直接跳过，不处理此消息
+		}
+
 		// fmt.Printf("%#v \n", msg)
 		hl7Service := services.NewHL7Service()
 		msgs := msg.Messages

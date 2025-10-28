@@ -8,7 +8,14 @@ type Configure struct {
 	Settings SettingsConfig `mapstructure:"settings"` // 嵌套的 settings
 }
 type SettingsConfig struct {
-	Database DatabaseConfig `mapstructure:"mysql"`
+	Database    DatabaseConfig    `mapstructure:"mysql"`
+	RateLimiter RateLimiterConfig `mapstructure:"rate_limiter"`
+}
+
+type RateLimiterConfig struct {
+	Enabled       bool `mapstructure:"enabled"`
+	MaxRequests   int  `mapstructure:"max_requests"`
+	WindowSeconds int  `mapstructure:"window_seconds"`
 }
 
 type DatabaseConfig struct {

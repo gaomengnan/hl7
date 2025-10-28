@@ -86,7 +86,7 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 				patientName string
 			)
 			if err != nil {
-				log.Logger.Error("PatientId Not Found In Database", zap.String("patient_id", patientId))
+				log.Logger.Error("PatientId Not Found In Oracle", zap.String("patient_id", patientId))
 
 				// 从数据库获取患者信息
 				manager, err := providers.GetDBManager()
@@ -113,14 +113,14 @@ func (HL7Service) Locality(messages []*models.HL7Message) error {
 				}
 
 				if patient.PatientUserID == 0 {
-					return fmt.Errorf("PatientId [%s] Not Found In Database", patientId)
+					return fmt.Errorf("PatientId [%s] Not Found In MysqlDatabase", patientId)
 				}
 				patientIdNo = patient.PatientIdentifyNo
 				patientName = patient.PatientName
 				// return err
 			}else{
 				if len(patientRecords) == 0 {
-					return fmt.Errorf("PatientId [%s] Not Found In Database", patientId)
+					return fmt.Errorf("PatientId [%s] Not Found In OracleDatabase", patientId)
 				}
 				patientIdNo = patientRecords[0].PATIENTIDENTIFYNO.String
 				patientName = patientRecords[0].PATIENTNAME.String

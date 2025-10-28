@@ -16,6 +16,7 @@ import (
 	"hl7/utils"
 
 	"github.com/spf13/cast"
+	"go.uber.org/zap"
 )
 
 var DB = database.Mysql
@@ -82,7 +83,7 @@ func process(conn net.Conn, ch chan *services.HL7Storage) {
 		data := buffer[:n]
 		// timestamp := time.Now().Format("20060102_150405")
 		// filename := fmt.Sprintf("rece_data_%s.txt", timestamp)
-		// ioutil.WriteFile("./hl7_temp/" + filename, data, 0644)
+		// ioutil.WriteFile("./hl7_temp/"+filename, data, 0o644)
 
 		// 处理读取到的数据
 		for _, b := range data {
@@ -125,6 +126,7 @@ func messageHandler(messageChan chan *services.HL7Storage) {
 
 		// 处理消息
 		if err := hl7Service.Locality(msgs); err != nil {
+			plog.Logger.Error("保存HL7消息失败", zap.String("错误信息", err.Error()))
 			hl7Service.ACK(err.Error(), msg.Conn)
 			continue
 		}

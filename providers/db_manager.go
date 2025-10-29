@@ -21,6 +21,7 @@ type Site struct {
 	SiteID   int      `gorm:"column:site_id"`
 	SiteNo   string   `gorm:"column:site_no"`
 	DBName   string   `gorm:"column:db_name"`
+	IsMain   int      `gorm:"column:is_main"`
 	Instance *gorm.DB `gorm:"-"`
 }
 
@@ -60,7 +61,7 @@ func newDBManager() (*DBManager, error) {
 }
 
 func (m *DBManager) GetSites() (sites []Site, err error) {
-	err = m.SystemDB.Table("sys_site").Select("site_id, site_no, db_name").Find(&sites).Error
+	err = m.SystemDB.Table("sys_site").Select("site_id, site_no, db_name, is_main").Find(&sites).Error
 	if err != nil {
 		return
 	}

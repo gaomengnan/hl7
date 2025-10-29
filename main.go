@@ -154,9 +154,13 @@ func messageHandler(messageChan chan *services.HL7Storage) {
 			// plog.Logger.Warn("达到速率限制，丢弃消息",
 			// 	zap.Int("队列长度", len(messageChan)))
 
-			// 发送拒绝响应
+			// 发送 OK 响应（即使达到速率限制）
 			hl7Service := services.NewHL7Service()
-			hl7Service.ACK("AR|Message processing rate exceeded, please try again later", msg.Conn)
+			msgs := msg.Messages
+			for _, parsedMessage := range msgs {
+				fmt.Println("MsgID: " + parsedMessage.MSH.ControlID + " Reached Rate Limit")
+				hl7Service.ACK(parsedMessage.NewAckInfo(), msg.Conn)
+			}
 
 			continue // 直接跳过，不处理此消息
 		}

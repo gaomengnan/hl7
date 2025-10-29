@@ -66,6 +66,26 @@ settings:
     pem: temp/pem.pem
   job:
     sync_project: "1 1 12 * *"
+    # 定时任务配置
+    jobs:
+      - name: "数据清理任务"
+        type: "data_cleanup"           # 对应 services.JobTypeDataCleanup 常量
+        enabled: true
+        schedule: "0 0 2 * * *"    # 每天凌晨2点执行
+        retention_days: 2          # 保留多少天的数据
+        batch_size: 1000           # 每次删除的批次大小
+      # - name: "数据同步任务"
+      #   type: "sync_data"
+      #   enabled: true
+      #   schedule: "0 */30 * * * *"    # 每30分钟执行一次
+      # - name: "生成日报"
+      #   type: "generate_report"
+      #   enabled: false
+      #   schedule: "0 0 8 * * *"       # 每天早上8点执行
+      # - name: "清理临时文件"
+      #   type: "cleanup_temp"
+      #   enabled: true
+      #   schedule: "0 0 3 * * *"       # 每天凌晨3点执行
   websocket:
     port: 8097
   # job使用

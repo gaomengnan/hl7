@@ -28,7 +28,7 @@ case $choice in
         echo ""
         echo "运行快速测试 (100条消息)..."
         echo ""
-        go run test/quick_sender.go
+        go run cmd/quick_test/main.go
         ;;
     3)
         echo ""
@@ -36,7 +36,7 @@ case $choice in
         echo "警告: 此测试需要约17分钟"
         read -p "确认继续? [y/N]: " confirm
         if [ "$confirm" = "y" ] || [ "$confirm" = "Y" ]; then
-            go run test/stress_sender.go
+            go run cmd/stress_test/main.go
         else
             echo "已取消"
         fi

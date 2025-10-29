@@ -1,4 +1,4 @@
-package main
+package test
 
 import (
 	"fmt"
@@ -8,7 +8,7 @@ import (
 
 // 快速测试脚本 - 100条消息
 // 使用方法: go run test/quick_test.go
-func main() {
+func QuickTest() {
 	var (
 		totalSent      int
 		totalProcessed int

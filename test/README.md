@@ -21,7 +21,7 @@ cd /opt/wwwroot/scripts/hl7
 
 # 2. 运行快速测试（另一个终端）
 cd /opt/wwwroot/scripts/hl7
-go run test/quick_sender.go
+go run cmd/quick_test/main.go
 ```
 
 **预期结果**: 
@@ -34,7 +34,7 @@ go run test/quick_sender.go
 ```bash
 # 运行完整测试
 cd /opt/wwwroot/scripts/hl7
-go run test/stress_sender.go
+go run cmd/stress_test/main.go
 ```
 
 **预期结果**:

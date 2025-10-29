@@ -1,4 +1,4 @@
-package main
+package test
 
 import (
 	"fmt"
@@ -8,7 +8,7 @@ import (
 
 // 简单的压力测试脚本
 // 使用方法: go run stress_test.go
-func main() {
+func StressTest() {
 	// 统计变量
 	var (
 		totalSent      int // 总发送数

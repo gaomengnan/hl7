@@ -6,8 +6,11 @@ replace pkg => ../../go/eDISC_API/base
 
 require (
 	github.com/go-sql-driver/mysql v1.7.1
+	github.com/robfig/cron/v3 v3.0.1
 	github.com/spf13/cast v1.7.0
 	github.com/spf13/viper v1.19.0
+	go.uber.org/zap v1.21.0
+	gorm.io/driver/mysql v1.5.7
 	pkg v0.0.0-00010101000000-000000000000
 )
 
@@ -30,11 +33,9 @@ require (
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/sijms/go-ora/v2 v2.5.3 // indirect
 	github.com/ugorji/go/codec v1.1.7 // indirect
-	go.uber.org/zap v1.21.0 // indirect
 	golang.org/x/crypto v0.21.0 // indirect
 	google.golang.org/protobuf v1.33.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
-	gorm.io/driver/mysql v1.5.7 // indirect
 )
 
 require (

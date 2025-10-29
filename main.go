@@ -7,8 +7,10 @@ import (
 	"log"
 	"net"
 	"os"
+	"os/signal"
 	"pkg/core/app"
 	"pkg/core/database"
+	"syscall"
 	"time"
 
 	plog "pkg/core/log"
@@ -31,6 +33,21 @@ func main() {
 	app.LoggerInit()
 	database.Setup("mysql")
 	database.Setup("oracle")
+
+	// 启动定时任务调度器
+	scheduler := services.NewSchedulerService()
+	if err := scheduler.Start(); err != nil {
+		plog.Logger.Error("启动定时任务调度器失败", zap.Error(err))
+	}
+
+	c := make(chan os.Signal, 1)
+	signal.Notify(c, os.Interrupt, syscall.SIGTERM)
+	go func() {
+		<-c
+		plog.Logger.Info("接收到关闭信号，正在关闭定时任务调度器...")
+		scheduler.Stop()
+		os.Exit(0)
+	}()
 
 	// 直接从 viper 读取速率限制配置
 	rateLimitEnabled := viper.GetBool("settings.rate_limiter.enabled")
